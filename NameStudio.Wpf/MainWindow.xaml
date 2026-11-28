@@ -37,7 +37,20 @@
      </StackPanel>
     </Grid>
    </TabItem>
-   <TabItem Header="  家族生成  " IsEnabled="False"/>
+   <TabItem Header="  家族生成  ">
+<Grid Margin="8"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+<StackPanel><TextBlock Text="选择家族起点（已保存人物）"/><WrapPanel Margin="0,8"><TextBox Width="180" Text="{Binding FamilyKeyword}"/><Button Content="查询人物" Command="{Binding LoadFamilyPeopleCommand}"/><ComboBox Width="280" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding Founder}" DisplayMemberPath="ChineseName"/></WrapPanel>
+<WrapPanel><StackPanel Width="100" Margin="0,0,12,8"><TextBlock Text="历史年份"/><TextBox Text="{Binding HistoricalYear}"/></StackPanel><StackPanel Width="100" Margin="0,0,12,8"><TextBlock Text="后代层数"/><TextBox Text="{Binding Generations}"/></StackPanel><StackPanel Width="100" Margin="0,0,12,8"><TextBlock Text="子女数量"/><TextBox Text="{Binding ChildrenPerFamily}"/></StackPanel><CheckBox Content="生成配偶" IsChecked="{Binding GenerateSpouses}" VerticalAlignment="Center"/></WrapPanel></StackPanel>
+<StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,8"><Button Content="预览家族" Command="{Binding PreviewFamilyCommand}" Style="{StaticResource PrimaryButton}"/><Button Content="确认保存" Command="{Binding SaveFamilyCommand}"/></StackPanel>
+<DataGrid Grid.Row="2" ItemsSource="{Binding FamilyPreview}" IsReadOnly="True"><DataGrid.Columns><DataGridTextColumn Header="中文姓名" Binding="{Binding ChineseName}" Width="*"/><DataGridTextColumn Header="原文姓名" Binding="{Binding FullName}" Width="*"/><DataGridTextColumn Header="出生年" Binding="{Binding BirthYear}" Width="100"/></DataGrid.Columns></DataGrid>
+</Grid></TabItem>
+<TabItem Header="  关系管理  "><Grid Margin="8"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions><StackPanel>
+<TextBlock Text="选择人物及关联对象（关系名称表示左侧人物的角色）" FontWeight="Bold"/>
+<WrapPanel Margin="0,8"><TextBox Width="160" Text="{Binding FamilyKeyword}"/><Button Content="查询人物" Command="{Binding LoadFamilyPeopleCommand}"/></WrapPanel>
+<WrapPanel Margin="0,8"><ComboBox Width="210" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding Founder}" DisplayMemberPath="ChineseName"/><ComboBox Width="120" ItemsSource="{Binding RelationTypes}" SelectedItem="{Binding RelationType}" DisplayMemberPath="Name"/><ComboBox Width="210" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding RelationTarget}" DisplayMemberPath="ChineseName"/><Button Content="建立关系" Command="{Binding AddRelationCommand}"/></WrapPanel>
+<WrapPanel Margin="0,8"><TextBox Width="100" Text="{Binding CustomRole}" ToolTip="正向关系名称"/><TextBox Width="100" Text="{Binding InverseRole}" ToolTip="反向关系名称"/><Button Content="新增自定义关系类型" Command="{Binding AddCustomTypeCommand}"/></WrapPanel>
+<WrapPanel Margin="0,8"><Button Content="查看直接关系" Command="{Binding LoadRelationsCommand}"/><Button Content="删除选中关系" Command="{Binding DeleteRelationCommand}"/></WrapPanel></StackPanel>
+<DataGrid Grid.Row="1" ItemsSource="{Binding RelatedPeople}" SelectedItem="{Binding SelectedRelation}" IsReadOnly="True"><DataGrid.Columns><DataGridTextColumn Header="人物" Binding="{Binding Name}" Width="*"/><DataGridTextColumn Header="与当前人物的关系" Binding="{Binding Role}" Width="*"/></DataGrid.Columns></DataGrid></Grid></TabItem>
    <TabItem Header="  家族树  " IsEnabled="False"/>
    <TabItem Header="  关系网络  " IsEnabled="False"/>
   </TabControl>
