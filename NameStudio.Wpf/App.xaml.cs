@@ -24,6 +24,8 @@ public partial class App:Application
    services.AddSingleton<IFamilyStore,FamilyStore>();
    services.AddSingleton<NameStudio.Relationships.FamilyGenerator>();
    services.AddSingleton<NameStudio.Relationships.RelationshipService>();
+   services.AddSingleton<NameStudio.Infrastructure.Configuration.SettingsService>(_=>new());
+   services.AddSingleton<BackupService>();
    services.AddSingleton<MainWindow>();
    provider=services.BuildServiceProvider();
    await provider.GetRequiredService<DatabaseInitializer>().InitializeAsync();
