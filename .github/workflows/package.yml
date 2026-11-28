@@ -1,0 +1,26 @@
+name: Package NameStudio
+on:
+  push:
+    branches: [main, feature/namestudio-foundation]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+      - run: dotnet test NameStudio.sln -c Release
+      - run: dotnet publish NameStudio.Wpf/NameStudio.Wpf.csproj -c Release -r win-x64 --self-contained true -p:Version=0.1.0-alpha -o publish
+      - shell: pwsh
+        run: |
+          if (!(Test-Path publish/NameStudio.Wpf.exe)) { throw 'Executable missing' }
+          if ((Get-ChildItem publish/Data/*.json).Count -ne 26) { throw 'Name catalogs missing' }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NameStudio-v0.1.0-alpha-win-x64
+          path: publish/
+          if-no-files-found: error
