@@ -1,4 +1,4 @@
-<Window x:Class="NameStudio.Wpf.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="NameStudio" Width="1200" Height="760" MinWidth="850" MinHeight="550" WindowStartupLocation="CenterScreen" Background="#F1F5F9" FontFamily="Microsoft YaHei UI">
+<Window x:Class="NameStudio.Wpf.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:graphs="clr-namespace:NameStudio.Visualization.Wpf.Controls;assembly=NameStudio.Visualization.Wpf" Title="NameStudio" Width="1200" Height="760" MinWidth="850" MinHeight="550" WindowStartupLocation="CenterScreen" Background="#F1F5F9" FontFamily="Microsoft YaHei UI">
  <DockPanel>
   <Border DockPanel.Dock="Top" Background="#172554" Padding="22,14"><TextBlock Text="NameStudio  |  历史人物与家族" Foreground="White" FontSize="23"/></Border>
   <Border DockPanel.Dock="Bottom" Background="White" Padding="16,10"><TextBlock Text="{Binding Status}" TextWrapping="Wrap"/></Border>
@@ -51,8 +51,8 @@
 <WrapPanel Margin="0,8"><TextBox Width="100" Text="{Binding CustomRole}" ToolTip="正向关系名称"/><TextBox Width="100" Text="{Binding InverseRole}" ToolTip="反向关系名称"/><Button Content="新增自定义关系类型" Command="{Binding AddCustomTypeCommand}"/></WrapPanel>
 <WrapPanel Margin="0,8"><Button Content="查看直接关系" Command="{Binding LoadRelationsCommand}"/><Button Content="删除选中关系" Command="{Binding DeleteRelationCommand}"/></WrapPanel></StackPanel>
 <DataGrid Grid.Row="1" ItemsSource="{Binding RelatedPeople}" SelectedItem="{Binding SelectedRelation}" IsReadOnly="True"><DataGrid.Columns><DataGridTextColumn Header="人物" Binding="{Binding Name}" Width="*"/><DataGridTextColumn Header="与当前人物的关系" Binding="{Binding Role}" Width="*"/></DataGrid.Columns></DataGrid></Grid></TabItem>
-   <TabItem Header="  家族树  " IsEnabled="False"/>
-   <TabItem Header="  关系网络  " IsEnabled="False"/>
+   <TabItem Header="  家族树  "><DockPanel Margin="8"><StackPanel DockPanel.Dock="Top" Margin="0,0,0,8"><WrapPanel><TextBox Width="150" Text="{Binding FamilyKeyword}"/><Button Content="查询人物" Command="{Binding LoadFamilyPeopleCommand}"/><ComboBox Width="220" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding Founder}" DisplayMemberPath="ChineseName"/><Button Content="显示家族树" Click="ShowTree_Click"/></WrapPanel><TextBlock Text="滚轮缩放 · 中键拖动 · 点击人物查看详情" Margin="0,8"/></StackPanel><graphs:FamilyTreeControl x:Name="FamilyTree"/></DockPanel></TabItem>
+   <TabItem Header="  关系网络  "><DockPanel Margin="8"><StackPanel DockPanel.Dock="Top" Margin="0,0,0,8"><WrapPanel><TextBox Width="150" Text="{Binding FamilyKeyword}"/><Button Content="查询人物" Command="{Binding LoadFamilyPeopleCommand}"/><ComboBox Width="220" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding Founder}" DisplayMemberPath="ChineseName"/><Button Content="显示关系网络" Click="ShowGraph_Click"/></WrapPanel><TextBlock Text="滚轮缩放 · 中键拖动 · 点击人物查看详情" Margin="0,8"/></StackPanel><graphs:RelationshipGraphControl x:Name="RelationGraph"/></DockPanel></TabItem>
   </TabControl>
  </DockPanel>
 </Window>
