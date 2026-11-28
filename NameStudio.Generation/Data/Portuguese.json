@@ -36,6 +36,56 @@
       "name": "Diogo",
       "chineseName": "迪奥戈",
       "weight": 1
+    },
+    {
+      "name": "José",
+      "chineseName": "若泽",
+      "weight": 1
+    },
+    {
+      "name": "Luís",
+      "chineseName": "路易斯",
+      "weight": 1
+    },
+    {
+      "name": "Afonso",
+      "chineseName": "阿丰索",
+      "weight": 1
+    },
+    {
+      "name": "Duarte",
+      "chineseName": "杜阿尔特",
+      "weight": 1
+    },
+    {
+      "name": "Henrique",
+      "chineseName": "恩里克",
+      "weight": 1
+    },
+    {
+      "name": "Jorge",
+      "chineseName": "若热",
+      "weight": 1
+    },
+    {
+      "name": "Gaspar",
+      "chineseName": "加斯帕尔",
+      "weight": 1
+    },
+    {
+      "name": "Baltasar",
+      "chineseName": "巴尔塔萨尔",
+      "weight": 1
+    },
+    {
+      "name": "Miguel",
+      "chineseName": "米格尔",
+      "weight": 1
+    },
+    {
+      "name": "Tomé",
+      "chineseName": "托梅",
+      "weight": 1
     }
   ],
   "femaleNames": [
@@ -68,6 +118,56 @@
       "name": "Leonor",
       "chineseName": "莱奥诺尔",
       "weight": 1
+    },
+    {
+      "name": "Joana",
+      "chineseName": "若安娜",
+      "weight": 1
+    },
+    {
+      "name": "Francisca",
+      "chineseName": "弗朗西斯卡",
+      "weight": 1
+    },
+    {
+      "name": "Teresa",
+      "chineseName": "特蕾莎",
+      "weight": 1
+    },
+    {
+      "name": "Madalena",
+      "chineseName": "马达莱娜",
+      "weight": 1
+    },
+    {
+      "name": "Luísa",
+      "chineseName": "路易莎",
+      "weight": 1
+    },
+    {
+      "name": "Inês",
+      "chineseName": "伊内斯",
+      "weight": 1
+    },
+    {
+      "name": "Antónia",
+      "chineseName": "安东尼娅",
+      "weight": 1
+    },
+    {
+      "name": "Clara",
+      "chineseName": "克拉拉",
+      "weight": 1
+    },
+    {
+      "name": "Branca",
+      "chineseName": "布兰卡",
+      "weight": 1
+    },
+    {
+      "name": "Guiomar",
+      "chineseName": "吉奥马尔",
+      "weight": 1
     }
   ],
   "familyNames": [
@@ -99,6 +199,56 @@
     {
       "name": "Sousa",
       "chineseName": "索萨",
+      "weight": 1
+    },
+    {
+      "name": "Almeida",
+      "chineseName": "阿尔梅达",
+      "weight": 1
+    },
+    {
+      "name": "Carvalho",
+      "chineseName": "卡瓦略",
+      "weight": 1
+    },
+    {
+      "name": "Teixeira",
+      "chineseName": "特谢拉",
+      "weight": 1
+    },
+    {
+      "name": "Correia",
+      "chineseName": "科雷亚",
+      "weight": 1
+    },
+    {
+      "name": "Martins",
+      "chineseName": "马丁斯",
+      "weight": 1
+    },
+    {
+      "name": "Lopes",
+      "chineseName": "洛佩斯",
+      "weight": 1
+    },
+    {
+      "name": "Nunes",
+      "chineseName": "努内斯",
+      "weight": 1
+    },
+    {
+      "name": "Gomes",
+      "chineseName": "戈梅斯",
+      "weight": 1
+    },
+    {
+      "name": "Mendes",
+      "chineseName": "门德斯",
+      "weight": 1
+    },
+    {
+      "name": "Barbosa",
+      "chineseName": "巴尔博萨",
       "weight": 1
     }
   ]
