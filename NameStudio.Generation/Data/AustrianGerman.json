@@ -1,0 +1,105 @@
+{
+  "countryCode": "HabsburgLands",
+  "cultureCode": "AustrianGerman",
+  "chineseName": "奥地利",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; Ottoman/Persian last elements are geographic bynames, not hereditary surnames; East Asian social status and spelling simplified",
+  "maleNames": [
+    {
+      "name": "Johann",
+      "chineseName": "约翰",
+      "weight": 1
+    },
+    {
+      "name": "Leopold",
+      "chineseName": "利奥波德",
+      "weight": 1
+    },
+    {
+      "name": "Ferdinand",
+      "chineseName": "斐迪南",
+      "weight": 1
+    },
+    {
+      "name": "Matthias",
+      "chineseName": "马蒂亚斯",
+      "weight": 1
+    },
+    {
+      "name": "Georg",
+      "chineseName": "格奥尔格",
+      "weight": 1
+    },
+    {
+      "name": "Jakob",
+      "chineseName": "雅各布",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Maria",
+      "chineseName": "玛丽亚",
+      "weight": 1
+    },
+    {
+      "name": "Anna",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Elisabeth",
+      "chineseName": "伊丽莎白",
+      "weight": 1
+    },
+    {
+      "name": "Katharina",
+      "chineseName": "卡塔琳娜",
+      "weight": 1
+    },
+    {
+      "name": "Barbara",
+      "chineseName": "芭芭拉",
+      "weight": 1
+    },
+    {
+      "name": "Magdalena",
+      "chineseName": "玛格达莱娜",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Bauer",
+      "chineseName": "鲍尔",
+      "weight": 1
+    },
+    {
+      "name": "Huber",
+      "chineseName": "胡贝尔",
+      "weight": 1
+    },
+    {
+      "name": "Gruber",
+      "chineseName": "格鲁贝尔",
+      "weight": 1
+    },
+    {
+      "name": "Mayr",
+      "chineseName": "迈尔",
+      "weight": 1
+    },
+    {
+      "name": "Hofer",
+      "chineseName": "霍费尔",
+      "weight": 1
+    },
+    {
+      "name": "Schmid",
+      "chineseName": "施密德",
+      "weight": 1
+    }
+  ]
+}
