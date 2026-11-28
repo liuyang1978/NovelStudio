@@ -76,6 +76,41 @@
       "name": "Bartolomé",
       "chineseName": "巴托洛梅",
       "weight": 1
+    },
+    {
+      "name": "Felipe",
+      "chineseName": "费利佩",
+      "weight": 1
+    },
+    {
+      "name": "Tomás",
+      "chineseName": "托马斯",
+      "weight": 1
+    },
+    {
+      "name": "Lucas",
+      "chineseName": "卢卡斯",
+      "weight": 1
+    },
+    {
+      "name": "Matías",
+      "chineseName": "马蒂亚斯",
+      "weight": 1
+    },
+    {
+      "name": "Jerónimo",
+      "chineseName": "赫罗尼莫",
+      "weight": 1
+    },
+    {
+      "name": "Agustín",
+      "chineseName": "阿古斯丁",
+      "weight": 1
+    },
+    {
+      "name": "Sebastián",
+      "chineseName": "塞瓦斯蒂安",
+      "weight": 1
     }
   ],
   "femaleNames": [
@@ -148,6 +183,36 @@
       "name": "Clara",
       "chineseName": "克拉拉",
       "weight": 1
+    },
+    {
+      "name": "Josefa",
+      "chineseName": "何塞法",
+      "weight": 1
+    },
+    {
+      "name": "Agustina",
+      "chineseName": "阿古斯蒂娜",
+      "weight": 1
+    },
+    {
+      "name": "Lucía",
+      "chineseName": "露西亚",
+      "weight": 1
+    },
+    {
+      "name": "Ángela",
+      "chineseName": "安赫拉",
+      "weight": 1
+    },
+    {
+      "name": "Elvira",
+      "chineseName": "埃尔维拉",
+      "weight": 1
+    },
+    {
+      "name": "Marina",
+      "chineseName": "玛丽娜",
+      "weight": 1
     }
   ],
   "familyNames": [
@@ -219,6 +284,51 @@
     {
       "name": "Morales",
       "chineseName": "莫拉莱斯",
+      "weight": 1
+    },
+    {
+      "name": "Alonso",
+      "chineseName": "阿隆索",
+      "weight": 1
+    },
+    {
+      "name": "Romero",
+      "chineseName": "罗梅罗",
+      "weight": 1
+    },
+    {
+      "name": "Navarro",
+      "chineseName": "纳瓦罗",
+      "weight": 1
+    },
+    {
+      "name": "Torres",
+      "chineseName": "托雷斯",
+      "weight": 1
+    },
+    {
+      "name": "Ramos",
+      "chineseName": "拉莫斯",
+      "weight": 1
+    },
+    {
+      "name": "Vega",
+      "chineseName": "维加",
+      "weight": 1
+    },
+    {
+      "name": "Castro",
+      "chineseName": "卡斯特罗",
+      "weight": 1
+    },
+    {
+      "name": "Ortega",
+      "chineseName": "奥尔特加",
+      "weight": 1
+    },
+    {
+      "name": "Mendoza",
+      "chineseName": "门多萨",
       "weight": 1
     }
   ]
