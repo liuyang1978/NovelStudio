@@ -26,6 +26,51 @@
       "name": "Jacques",
       "chineseName": "雅克",
       "weight": 1
+    },
+    {
+      "name": "Antoine",
+      "chineseName": "安托万",
+      "weight": 1
+    },
+    {
+      "name": "François",
+      "chineseName": "弗朗索瓦",
+      "weight": 1
+    },
+    {
+      "name": "Claude",
+      "chineseName": "克洛德",
+      "weight": 1
+    },
+    {
+      "name": "Henri",
+      "chineseName": "亨利",
+      "weight": 1
+    },
+    {
+      "name": "Nicolas",
+      "chineseName": "尼古拉",
+      "weight": 1
+    },
+    {
+      "name": "Guillaume",
+      "chineseName": "纪尧姆",
+      "weight": 1
+    },
+    {
+      "name": "Charles",
+      "chineseName": "夏尔",
+      "weight": 1
+    },
+    {
+      "name": "Étienne",
+      "chineseName": "艾蒂安",
+      "weight": 1
+    },
+    {
+      "name": "Michel",
+      "chineseName": "米歇尔",
+      "weight": 1
     }
   ],
   "femaleNames": [
@@ -48,6 +93,51 @@
       "name": "Marguerite",
       "chineseName": "玛格丽特",
       "weight": 1
+    },
+    {
+      "name": "Catherine",
+      "chineseName": "卡特琳",
+      "weight": 1
+    },
+    {
+      "name": "Élisabeth",
+      "chineseName": "伊丽莎白",
+      "weight": 1
+    },
+    {
+      "name": "Louise",
+      "chineseName": "路易丝",
+      "weight": 1
+    },
+    {
+      "name": "Françoise",
+      "chineseName": "弗朗索瓦丝",
+      "weight": 1
+    },
+    {
+      "name": "Madeleine",
+      "chineseName": "玛德莱娜",
+      "weight": 1
+    },
+    {
+      "name": "Charlotte",
+      "chineseName": "夏洛特",
+      "weight": 1
+    },
+    {
+      "name": "Suzanne",
+      "chineseName": "苏珊娜",
+      "weight": 1
+    },
+    {
+      "name": "Claire",
+      "chineseName": "克莱尔",
+      "weight": 1
+    },
+    {
+      "name": "Judith",
+      "chineseName": "朱迪特",
+      "weight": 1
     }
   ],
   "familyNames": [
@@ -69,6 +159,56 @@
     {
       "name": "Lefèvre",
       "chineseName": "勒费弗尔",
+      "weight": 1
+    },
+    {
+      "name": "Dubois",
+      "chineseName": "迪布瓦",
+      "weight": 1
+    },
+    {
+      "name": "Durand",
+      "chineseName": "迪朗",
+      "weight": 1
+    },
+    {
+      "name": "Petit",
+      "chineseName": "珀蒂",
+      "weight": 1
+    },
+    {
+      "name": "Robert",
+      "chineseName": "罗贝尔",
+      "weight": 1
+    },
+    {
+      "name": "Richard",
+      "chineseName": "里夏尔",
+      "weight": 1
+    },
+    {
+      "name": "Simon",
+      "chineseName": "西蒙",
+      "weight": 1
+    },
+    {
+      "name": "Laurent",
+      "chineseName": "洛朗",
+      "weight": 1
+    },
+    {
+      "name": "Michel",
+      "chineseName": "米歇尔",
+      "weight": 1
+    },
+    {
+      "name": "Thomas",
+      "chineseName": "托马",
+      "weight": 1
+    },
+    {
+      "name": "Legrand",
+      "chineseName": "勒格朗",
       "weight": 1
     }
   ]
