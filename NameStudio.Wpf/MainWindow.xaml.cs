@@ -1,0 +1,3 @@
+using System.Windows;
+namespace NameStudio.Wpf;
+public partial class MainWindow : Window { public MainWindow(){InitializeComponent();} }
