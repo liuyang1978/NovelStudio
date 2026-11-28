@@ -1,0 +1,105 @@
+{
+  "countryCode": "Scotland",
+  "cultureCode": "Scottish",
+  "chineseName": "苏格兰",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; not frequency data",
+  "maleNames": [
+    {
+      "name": "James",
+      "chineseName": "詹姆斯",
+      "weight": 1
+    },
+    {
+      "name": "Alexander",
+      "chineseName": "亚历山大",
+      "weight": 1
+    },
+    {
+      "name": "Robert",
+      "chineseName": "罗伯特",
+      "weight": 1
+    },
+    {
+      "name": "Andrew",
+      "chineseName": "安德鲁",
+      "weight": 1
+    },
+    {
+      "name": "David",
+      "chineseName": "大卫",
+      "weight": 1
+    },
+    {
+      "name": "Archibald",
+      "chineseName": "阿奇博尔德",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Margaret",
+      "chineseName": "玛格丽特",
+      "weight": 1
+    },
+    {
+      "name": "Janet",
+      "chineseName": "珍妮特",
+      "weight": 1
+    },
+    {
+      "name": "Isobel",
+      "chineseName": "伊莎贝尔",
+      "weight": 1
+    },
+    {
+      "name": "Agnes",
+      "chineseName": "阿格尼丝",
+      "weight": 1
+    },
+    {
+      "name": "Elizabeth",
+      "chineseName": "伊丽莎白",
+      "weight": 1
+    },
+    {
+      "name": "Jean",
+      "chineseName": "琼",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Campbell",
+      "chineseName": "坎贝尔",
+      "weight": 1
+    },
+    {
+      "name": "Stewart",
+      "chineseName": "斯图尔特",
+      "weight": 1
+    },
+    {
+      "name": "Graham",
+      "chineseName": "格雷厄姆",
+      "weight": 1
+    },
+    {
+      "name": "Scott",
+      "chineseName": "斯科特",
+      "weight": 1
+    },
+    {
+      "name": "MacDonald",
+      "chineseName": "麦克唐纳",
+      "weight": 1
+    },
+    {
+      "name": "Fraser",
+      "chineseName": "弗雷泽",
+      "weight": 1
+    }
+  ]
+}
