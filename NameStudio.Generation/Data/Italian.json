@@ -1,0 +1,105 @@
+{
+  "countryCode": "Italy",
+  "cultureCode": "Italian",
+  "chineseName": "意大利诸邦",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; not frequency data",
+  "maleNames": [
+    {
+      "name": "Giovanni",
+      "chineseName": "乔瓦尼",
+      "weight": 1
+    },
+    {
+      "name": "Francesco",
+      "chineseName": "弗朗切斯科",
+      "weight": 1
+    },
+    {
+      "name": "Antonio",
+      "chineseName": "安东尼奥",
+      "weight": 1
+    },
+    {
+      "name": "Giuseppe",
+      "chineseName": "朱塞佩",
+      "weight": 1
+    },
+    {
+      "name": "Pietro",
+      "chineseName": "彼得罗",
+      "weight": 1
+    },
+    {
+      "name": "Lorenzo",
+      "chineseName": "洛伦佐",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Maria",
+      "chineseName": "玛丽亚",
+      "weight": 1
+    },
+    {
+      "name": "Anna",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Caterina",
+      "chineseName": "卡泰丽娜",
+      "weight": 1
+    },
+    {
+      "name": "Lucia",
+      "chineseName": "露琪亚",
+      "weight": 1
+    },
+    {
+      "name": "Elisabetta",
+      "chineseName": "伊丽莎贝塔",
+      "weight": 1
+    },
+    {
+      "name": "Margherita",
+      "chineseName": "玛格丽塔",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Rossi",
+      "chineseName": "罗西",
+      "weight": 1
+    },
+    {
+      "name": "Conti",
+      "chineseName": "孔蒂",
+      "weight": 1
+    },
+    {
+      "name": "Moretti",
+      "chineseName": "莫雷蒂",
+      "weight": 1
+    },
+    {
+      "name": "Marini",
+      "chineseName": "马里尼",
+      "weight": 1
+    },
+    {
+      "name": "Visconti",
+      "chineseName": "维斯孔蒂",
+      "weight": 1
+    },
+    {
+      "name": "Barbieri",
+      "chineseName": "巴尔别里",
+      "weight": 1
+    }
+  ]
+}
