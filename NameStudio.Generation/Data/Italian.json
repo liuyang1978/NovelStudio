@@ -36,6 +36,56 @@
       "name": "Lorenzo",
       "chineseName": "洛伦佐",
       "weight": 1
+    },
+    {
+      "name": "Giulio",
+      "chineseName": "朱利奥",
+      "weight": 1
+    },
+    {
+      "name": "Paolo",
+      "chineseName": "保罗",
+      "weight": 1
+    },
+    {
+      "name": "Marco",
+      "chineseName": "马尔科",
+      "weight": 1
+    },
+    {
+      "name": "Matteo",
+      "chineseName": "马泰奥",
+      "weight": 1
+    },
+    {
+      "name": "Andrea",
+      "chineseName": "安德烈亚",
+      "weight": 1
+    },
+    {
+      "name": "Domenico",
+      "chineseName": "多梅尼科",
+      "weight": 1
+    },
+    {
+      "name": "Bartolomeo",
+      "chineseName": "巴尔托洛梅奥",
+      "weight": 1
+    },
+    {
+      "name": "Vincenzo",
+      "chineseName": "温琴佐",
+      "weight": 1
+    },
+    {
+      "name": "Carlo",
+      "chineseName": "卡洛",
+      "weight": 1
+    },
+    {
+      "name": "Alessandro",
+      "chineseName": "亚历山德罗",
+      "weight": 1
     }
   ],
   "femaleNames": [
@@ -68,6 +118,56 @@
       "name": "Margherita",
       "chineseName": "玛格丽塔",
       "weight": 1
+    },
+    {
+      "name": "Giovanna",
+      "chineseName": "乔万娜",
+      "weight": 1
+    },
+    {
+      "name": "Francesca",
+      "chineseName": "弗朗切斯卡",
+      "weight": 1
+    },
+    {
+      "name": "Antonia",
+      "chineseName": "安东尼娅",
+      "weight": 1
+    },
+    {
+      "name": "Angela",
+      "chineseName": "安杰拉",
+      "weight": 1
+    },
+    {
+      "name": "Barbara",
+      "chineseName": "芭芭拉",
+      "weight": 1
+    },
+    {
+      "name": "Chiara",
+      "chineseName": "基娅拉",
+      "weight": 1
+    },
+    {
+      "name": "Lucrezia",
+      "chineseName": "卢克雷齐娅",
+      "weight": 1
+    },
+    {
+      "name": "Isabella",
+      "chineseName": "伊莎贝拉",
+      "weight": 1
+    },
+    {
+      "name": "Maddalena",
+      "chineseName": "马达莱娜",
+      "weight": 1
+    },
+    {
+      "name": "Teresa",
+      "chineseName": "特蕾莎",
+      "weight": 1
     }
   ],
   "familyNames": [
@@ -99,6 +199,56 @@
     {
       "name": "Barbieri",
       "chineseName": "巴尔别里",
+      "weight": 1
+    },
+    {
+      "name": "Bianchi",
+      "chineseName": "比安基",
+      "weight": 1
+    },
+    {
+      "name": "Ricci",
+      "chineseName": "里奇",
+      "weight": 1
+    },
+    {
+      "name": "Romano",
+      "chineseName": "罗马诺",
+      "weight": 1
+    },
+    {
+      "name": "Colombo",
+      "chineseName": "科隆博",
+      "weight": 1
+    },
+    {
+      "name": "Gallo",
+      "chineseName": "加洛",
+      "weight": 1
+    },
+    {
+      "name": "Fontana",
+      "chineseName": "丰塔纳",
+      "weight": 1
+    },
+    {
+      "name": "Marchetti",
+      "chineseName": "马尔凯蒂",
+      "weight": 1
+    },
+    {
+      "name": "Monti",
+      "chineseName": "蒙蒂",
+      "weight": 1
+    },
+    {
+      "name": "Serra",
+      "chineseName": "塞拉",
+      "weight": 1
+    },
+    {
+      "name": "Rinaldi",
+      "chineseName": "里纳尔迪",
       "weight": 1
     }
   ]
