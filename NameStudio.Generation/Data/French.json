@@ -1,0 +1,75 @@
+{
+  "countryCode": "France",
+  "cultureCode": "French",
+  "chineseName": "法兰西",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified development sample; simplified naming rules",
+  "maleNames": [
+    {
+      "name": "Jean",
+      "chineseName": "让",
+      "weight": 1
+    },
+    {
+      "name": "Pierre",
+      "chineseName": "皮埃尔",
+      "weight": 1
+    },
+    {
+      "name": "Louis",
+      "chineseName": "路易",
+      "weight": 1
+    },
+    {
+      "name": "Jacques",
+      "chineseName": "雅克",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Marie",
+      "chineseName": "玛丽",
+      "weight": 1
+    },
+    {
+      "name": "Anne",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Jeanne",
+      "chineseName": "让娜",
+      "weight": 1
+    },
+    {
+      "name": "Marguerite",
+      "chineseName": "玛格丽特",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Martin",
+      "chineseName": "马丁",
+      "weight": 1
+    },
+    {
+      "name": "Bernard",
+      "chineseName": "贝尔纳",
+      "weight": 1
+    },
+    {
+      "name": "Moreau",
+      "chineseName": "莫罗",
+      "weight": 1
+    },
+    {
+      "name": "Lefèvre",
+      "chineseName": "勒费弗尔",
+      "weight": 1
+    }
+  ]
+}
