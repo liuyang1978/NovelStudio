@@ -8,7 +8,7 @@ using NameStudio.Core.Interfaces;
 using NameStudio.Core.Models;
 using NameStudio.Infrastructure.Database;
 namespace NameStudio.Wpf.ViewModels;
-public partial class MainViewModel(INameGenerator generator, IPersonRepository repository):ObservableObject
+public partial class MainViewModel(INameGenerator generator, IPersonRepository repository, NameStudio.Relationships.FamilyGenerator familyGenerator, IFamilyStore familyStore, NameStudio.Relationships.RelationshipService relationshipService, IRelationshipRepository relationshipRepository):ObservableObject
 {
  public IReadOnlyList<NameCulture> Cultures=>generator.Cultures;
  public Gender[] Genders=>Enum.GetValues<Gender>();
@@ -25,7 +25,7 @@ public partial class MainViewModel(INameGenerator generator, IPersonRepository r
  [ObservableProperty] private Person? selectedPerson;
  [ObservableProperty] private bool busy;
  private Guid WorldId=>DatabaseInitializer.DefaultWorldId;
- public async Task InitializeAsync(){Culture=Cultures.FirstOrDefault();await SearchAsync();}
+ public async Task InitializeAsync(){Culture=Cultures.FirstOrDefault();await SearchAsync();await LoadFamilyPeopleAsync();}
  [RelayCommand]
  private void Generate()
  {
@@ -84,4 +84,85 @@ public partial class MainViewModel(INameGenerator generator, IPersonRepository r
   catch(Exception ex){Status=ex.Message;}
   finally{Busy=false;}
  }
+
+ public ObservableCollection<Person> FamilyPeople {get;}=[];
+ public ObservableCollection<Person> FamilyPreview {get;}=[];
+ public ObservableCollection<RelationshipType> RelationTypes {get;}=[];
+ public ObservableCollection<RelationRow> RelatedPeople {get;}=[];
+ public sealed record RelationRow(Guid Id,string Name,string Role);
+ [ObservableProperty] private Person? founder;
+ [ObservableProperty] private Person? relationTarget;
+ [ObservableProperty] private RelationshipType? relationType;
+ [ObservableProperty] private RelationRow? selectedRelation;
+ [ObservableProperty] private int generations=2;
+ [ObservableProperty] private int childrenPerFamily=2;
+ [ObservableProperty] private bool generateSpouses=true;
+ [ObservableProperty] private string familyKeyword="";
+ [ObservableProperty] private string customRole="";
+ [ObservableProperty] private string inverseRole="";
+ private FamilyPlan? plan;
+ partial void OnFounderChanged(Person? value){plan=null;FamilyPreview.Clear();RelatedPeople.Clear();}
+ private async Task RunFamilyAsync(Func<Task> action)
+ {
+  if(Busy)return;Busy=true;
+  try{await action();}catch(Exception ex){Status=ex.Message;}finally{Busy=false;}
+ }
+ [RelayCommand]
+ private Task LoadFamilyPeopleAsync()=>RunFamilyAsync(async()=>{
+  var id=Founder?.Id;
+  var rows=await repository.SearchAsync(WorldId,FamilyKeyword);
+  FamilyPeople.Clear();foreach(var p in rows)FamilyPeople.Add(p);
+  Founder=FamilyPeople.FirstOrDefault(p=>p.Id==id);
+  RelationTypes.Clear();foreach(var t in await relationshipRepository.GetTypesAsync())RelationTypes.Add(t);
+  Status=$"找到 {FamilyPeople.Count} 人";
+ });
+ [RelayCommand]
+ private void PreviewFamily()
+ {
+  if(Busy||Founder==null)return;
+  plan=null;FamilyPreview.Clear();
+  try{plan=familyGenerator.Generate(Founder,HistoricalYear,Generations,ChildrenPerFamily,GenerateSpouses);
+   foreach(var p in plan.People)FamilyPreview.Add(p);
+   Status=$"预览：{plan.People.Count} 人，{plan.Relationships.Count} 条关系";
+  }catch(Exception ex){Status=ex.Message;}
+ }
+ [RelayCommand]
+ private Task SaveFamilyAsync()=>RunFamilyAsync(async()=>{
+  if(plan==null||plan.People.Count==0)return;
+  await familyStore.SaveAsync(plan);plan=null;FamilyPreview.Clear();
+  Status="家族已保存";await RefreshAsync();
+ });
+ private async Task RefreshRelationsAsync()
+ {
+  RelatedPeople.Clear();if(Founder==null)return;
+  foreach(var r in await relationshipService.GetRelatedAsync(Founder.Id))
+  {
+   var p=await repository.GetAsync(r.PersonId);
+   if(p!=null)RelatedPeople.Add(new RelationRow(r.RelationshipId,p.GetDisplayName(NameDisplayMode.Both),r.Role));
+  }
+ }
+ [RelayCommand]
+ private Task LoadRelationsAsync()=>RunFamilyAsync(RefreshRelationsAsync);
+ [RelayCommand]
+ private Task AddRelationAsync()=>RunFamilyAsync(async()=>{
+  if(Founder==null||RelationTarget==null||RelationType==null)return;
+  await relationshipService.AddAsync(Founder.Id,RelationTarget.Id,RelationType.Id,HistoricalYear);
+  await RefreshRelationsAsync();Status="关系已建立";
+ });
+ [RelayCommand]
+ private Task DeleteRelationAsync()=>RunFamilyAsync(async()=>{
+  if(SelectedRelation==null)return;
+  await relationshipRepository.DeleteAsync(SelectedRelation.Id);await RefreshRelationsAsync();Status="关系已删除";
+ });
+ [RelayCommand]
+ private Task AddCustomTypeAsync()=>RunFamilyAsync(async()=>{
+  var name=CustomRole.Trim();var inverse=InverseRole.Trim();
+  if(name.Length==0||inverse.Length==0)throw new ArgumentException("请输入正反向关系名称");
+  var id=Guid.NewGuid().ToString("N");var other=name==inverse?id:Guid.NewGuid().ToString("N");
+  var types=new List<RelationshipType>{new(){Id=id,Name=name,InverseTypeId=other,IsSymmetric=id==other,Category=RelationshipCategory.Custom}};
+  if(id!=other)types.Add(new(){Id=other,Name=inverse,InverseTypeId=id,Category=RelationshipCategory.Custom});
+  await relationshipRepository.AddTypesAsync(types);
+  RelationTypes.Clear();foreach(var t in await relationshipRepository.GetTypesAsync())RelationTypes.Add(t);
+  Status="自定义关系已添加";
+ });
 }
