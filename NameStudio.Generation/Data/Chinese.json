@@ -1,0 +1,75 @@
+{
+  "countryCode": "China",
+  "cultureCode": "Chinese",
+  "chineseName": "中国",
+  "familyNameFirst": true,
+  "separator": "",
+  "chineseSeparator": "",
+  "source": "Unverified development sample; simplified naming rules",
+  "maleNames": [
+    {
+      "name": "文",
+      "chineseName": "文",
+      "weight": 1
+    },
+    {
+      "name": "德",
+      "chineseName": "德",
+      "weight": 1
+    },
+    {
+      "name": "明",
+      "chineseName": "明",
+      "weight": 1
+    },
+    {
+      "name": "承",
+      "chineseName": "承",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "兰",
+      "chineseName": "兰",
+      "weight": 1
+    },
+    {
+      "name": "玉",
+      "chineseName": "玉",
+      "weight": 1
+    },
+    {
+      "name": "梅",
+      "chineseName": "梅",
+      "weight": 1
+    },
+    {
+      "name": "英",
+      "chineseName": "英",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "王",
+      "chineseName": "王",
+      "weight": 1
+    },
+    {
+      "name": "李",
+      "chineseName": "李",
+      "weight": 1
+    },
+    {
+      "name": "张",
+      "chineseName": "张",
+      "weight": 1
+    },
+    {
+      "name": "陈",
+      "chineseName": "陈",
+      "weight": 1
+    }
+  ]
+}
