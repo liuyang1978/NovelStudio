@@ -1,0 +1,105 @@
+{
+  "countryCode": "MughalIndia",
+  "cultureCode": "MughalPersianate",
+  "chineseName": "莫卧儿印度（波斯语文化）",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style sample; modern spelling and simplified social conventions; geographic bynames are not hereditary surnames",
+  "maleNames": [
+    {
+      "name": "Muhammad",
+      "chineseName": "穆罕默德",
+      "weight": 1
+    },
+    {
+      "name": "Ali",
+      "chineseName": "阿里",
+      "weight": 1
+    },
+    {
+      "name": "Hasan",
+      "chineseName": "哈桑",
+      "weight": 1
+    },
+    {
+      "name": "Husain",
+      "chineseName": "侯赛因",
+      "weight": 1
+    },
+    {
+      "name": "Abdullah",
+      "chineseName": "阿卜杜拉",
+      "weight": 1
+    },
+    {
+      "name": "Ibrahim",
+      "chineseName": "易卜拉欣",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Fatima",
+      "chineseName": "法蒂玛",
+      "weight": 1
+    },
+    {
+      "name": "Zainab",
+      "chineseName": "宰娜卜",
+      "weight": 1
+    },
+    {
+      "name": "Maryam",
+      "chineseName": "玛丽亚姆",
+      "weight": 1
+    },
+    {
+      "name": "Aisha",
+      "chineseName": "阿伊莎",
+      "weight": 1
+    },
+    {
+      "name": "Khadija",
+      "chineseName": "赫蒂彻",
+      "weight": 1
+    },
+    {
+      "name": "Sakina",
+      "chineseName": "萨基娜",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Lahori",
+      "chineseName": "拉合尔人",
+      "weight": 1
+    },
+    {
+      "name": "Dehlavi",
+      "chineseName": "德里人",
+      "weight": 1
+    },
+    {
+      "name": "Kashmiri",
+      "chineseName": "克什米尔人",
+      "weight": 1
+    },
+    {
+      "name": "Shirazi",
+      "chineseName": "设拉子人",
+      "weight": 1
+    },
+    {
+      "name": "Bukhari",
+      "chineseName": "布哈拉人",
+      "weight": 1
+    },
+    {
+      "name": "Isfahani",
+      "chineseName": "伊斯法罕人",
+      "weight": 1
+    }
+  ]
+}
