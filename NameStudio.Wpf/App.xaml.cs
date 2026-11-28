@@ -21,6 +21,9 @@ public partial class App:Application
    services.AddSingleton(_=>new NameStudio.Generation.JsonNameCatalog(System.IO.Path.Combine(AppContext.BaseDirectory,"Data")));
    services.AddSingleton<INameGenerator,NameStudio.Generation.NameGenerator>();
    services.AddSingleton<NameStudio.Wpf.ViewModels.MainViewModel>();
+   services.AddSingleton<IFamilyStore,FamilyStore>();
+   services.AddSingleton<NameStudio.Relationships.FamilyGenerator>();
+   services.AddSingleton<NameStudio.Relationships.RelationshipService>();
    services.AddSingleton<MainWindow>();
    provider=services.BuildServiceProvider();
    await provider.GetRequiredService<DatabaseInitializer>().InitializeAsync();
