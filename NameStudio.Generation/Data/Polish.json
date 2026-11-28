@@ -1,0 +1,105 @@
+{
+  "countryCode": "Poland",
+  "cultureCode": "Polish",
+  "chineseName": "波兰",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; not frequency data",
+  "maleNames": [
+    {
+      "name": "Jan",
+      "chineseName": "扬",
+      "weight": 1
+    },
+    {
+      "name": "Piotr",
+      "chineseName": "彼得",
+      "weight": 1
+    },
+    {
+      "name": "Stanisław",
+      "chineseName": "斯坦尼斯瓦夫",
+      "weight": 1
+    },
+    {
+      "name": "Andrzej",
+      "chineseName": "安杰伊",
+      "weight": 1
+    },
+    {
+      "name": "Jakub",
+      "chineseName": "雅库布",
+      "weight": 1
+    },
+    {
+      "name": "Mikołaj",
+      "chineseName": "米科瓦伊",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Anna",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Katarzyna",
+      "chineseName": "卡塔日娜",
+      "weight": 1
+    },
+    {
+      "name": "Zofia",
+      "chineseName": "佐菲娅",
+      "weight": 1
+    },
+    {
+      "name": "Barbara",
+      "chineseName": "芭芭拉",
+      "weight": 1
+    },
+    {
+      "name": "Elżbieta",
+      "chineseName": "埃尔日别塔",
+      "weight": 1
+    },
+    {
+      "name": "Magdalena",
+      "chineseName": "玛格达莱娜",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Kowalski",
+      "chineseName": "科瓦尔斯基",
+      "weight": 1
+    },
+    {
+      "name": "Nowak",
+      "chineseName": "诺瓦克",
+      "weight": 1
+    },
+    {
+      "name": "Wiśniewski",
+      "chineseName": "维希涅夫斯基",
+      "weight": 1
+    },
+    {
+      "name": "Zieliński",
+      "chineseName": "杰林斯基",
+      "weight": 1
+    },
+    {
+      "name": "Wójcik",
+      "chineseName": "武伊齐克",
+      "weight": 1
+    },
+    {
+      "name": "Kaczmarek",
+      "chineseName": "卡奇马雷克",
+      "weight": 1
+    }
+  ]
+}
