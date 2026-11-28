@@ -1,5 +1,6 @@
 using System.Collections.ObjectModel;
 using System.Windows;
+using NameStudio.Infrastructure.Configuration;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using NameStudio.Core.Entities;
@@ -8,7 +9,7 @@ using NameStudio.Core.Interfaces;
 using NameStudio.Core.Models;
 using NameStudio.Infrastructure.Database;
 namespace NameStudio.Wpf.ViewModels;
-public partial class MainViewModel(INameGenerator generator, IPersonRepository repository, NameStudio.Relationships.FamilyGenerator familyGenerator, IFamilyStore familyStore, NameStudio.Relationships.RelationshipService relationshipService, IRelationshipRepository relationshipRepository):ObservableObject
+public partial class MainViewModel(INameGenerator generator, IPersonRepository repository, NameStudio.Relationships.FamilyGenerator familyGenerator, IFamilyStore familyStore, NameStudio.Relationships.RelationshipService relationshipService, IRelationshipRepository relationshipRepository,IWorldRepository worldRepository,SettingsService settingsService,BackupService backupService):ObservableObject
 {
  public IReadOnlyList<NameCulture> Cultures=>generator.Cultures;
  public Gender[] Genders=>Enum.GetValues<Gender>();
@@ -24,8 +25,21 @@ public partial class MainViewModel(INameGenerator generator, IPersonRepository r
  [ObservableProperty] private string status="就绪";
  [ObservableProperty] private Person? selectedPerson;
  [ObservableProperty] private bool busy;
- private Guid WorldId=>DatabaseInitializer.DefaultWorldId;
- public async Task InitializeAsync(){Culture=Cultures.FirstOrDefault();await SearchAsync();await LoadFamilyPeopleAsync();}
+ private Guid WorldId=>ActiveWorld?.Id??DatabaseInitializer.DefaultWorldId;
+ public async Task InitializeAsync()
+ {
+  try{
+   AppSettings settings;
+   try{settings=settingsService.Load();}catch{settings=new AppSettings();Status="配置读取失败，使用默认配置";}
+   Culture=Cultures.FirstOrDefault(c=>c.CultureCode==settings.DefaultCultureCode)??Cultures.FirstOrDefault();
+   City=settings.DefaultCity;Age=Math.Clamp(settings.DefaultAge,0,120);Count=Math.Clamp(settings.DefaultCount,1,1000);
+   DisplayMode=settings.NameDisplayMode;
+   foreach(var w in await worldRepository.GetAllAsync())Worlds.Add(w);
+   ActiveWorld=Worlds.FirstOrDefault(w=>w.Id==settings.CurrentWorldId)??Worlds.First();
+   TargetWorld=ActiveWorld;HistoricalYear=ActiveWorld.CurrentYear;
+   await SearchAsync();await LoadFamilyPeopleAsync();
+  }catch(Exception ex){Status=ex.Message;}
+ }
  [RelayCommand]
  private void Generate()
  {
@@ -181,4 +195,42 @@ public partial class MainViewModel(INameGenerator generator, IPersonRepository r
   var labels=(await relationshipRepository.GetTypesAsync()).ToDictionary(t=>t.Id,t=>t.Name);
   return (people,edges,labels);
  }
+
+ public ObservableCollection<World> Worlds {get;}=[];
+ public NameDisplayMode[] DisplayModes=>Enum.GetValues<NameDisplayMode>();
+ [ObservableProperty] private NameDisplayMode displayMode=NameDisplayMode.Both;
+ [ObservableProperty] private World? activeWorld;
+ [ObservableProperty] private World? targetWorld;
+ [ObservableProperty] private string newWorldName="";
+ [ObservableProperty] private int newWorldYear=1650;
+ public event Action? WorldChanged;
+ [RelayCommand]
+ private Task SwitchWorldAsync()=>RunFamilyAsync(async()=>{
+  if(TargetWorld==null||TargetWorld.Id==WorldId)return;
+  if((Generated.Count>0||plan!=null)&&MessageBox.Show("切换世界将清除未保存的预览，继续？","确认",MessageBoxButton.YesNo)!=MessageBoxResult.Yes)return;
+  ActiveWorld=TargetWorld;HistoricalYear=ActiveWorld.CurrentYear;
+  Generated.Clear();People.Clear();FamilyPeople.Clear();Founder=null;RelationTarget=null;SelectedPerson=null;SelectedRelation=null;plan=null;FamilyPreview.Clear();RelatedPeople.Clear();Keyword="";FamilyKeyword="";
+  WorldChanged?.Invoke();
+  await RefreshAsync();
+  foreach(var p in await repository.SearchAsync(WorldId))FamilyPeople.Add(p);
+  SavePreferences();Status="已切换历史世界";
+ });
+ [RelayCommand]
+ private Task CreateWorldAsync()=>RunFamilyAsync(async()=>{
+  if(string.IsNullOrWhiteSpace(NewWorldName)||NewWorldYear is <1601 or >1700)throw new ArgumentException("请输入世界名称及有效年份");
+  var w=new World{Name=NewWorldName.Trim(),CurrentYear=NewWorldYear};
+  await worldRepository.SaveAsync(w);Worlds.Add(w);TargetWorld=w;NewWorldName="";Status="世界已创建，请点击切换";
+ });
+ private void SavePreferences()=>settingsService.Save(new AppSettings{CurrentWorldId=WorldId,DefaultCultureCode=Culture?.CultureCode??"English",DefaultCity=City,DefaultAge=Age,DefaultCount=Count,NameDisplayMode=DisplayMode});
+ [RelayCommand]
+ private Task SaveSettingsAsync()=>RunFamilyAsync(async()=>{
+  if(ActiveWorld==null||HistoricalYear is <1601 or >1700||Age is <0 or >120||Count is <1 or >1000)throw new ArgumentException("设置超出有效范围");
+  ActiveWorld.CurrentYear=HistoricalYear;await worldRepository.SaveAsync(ActiveWorld);SavePreferences();Status="设置已保存";
+ });
+ [RelayCommand]
+ private Task BackupAsync()=>RunFamilyAsync(async()=>{
+  var dialog=new Microsoft.Win32.SaveFileDialog{Filter="SQLite 数据库|*.db",FileName="NameStudio-"+DateTime.Now.ToString("yyyyMMdd-HHmmss")+".db"};
+  if(dialog.ShowDialog()!=true)return;
+  await backupService.BackupAsync(dialog.FileName);Status="数据库备份成功："+dialog.FileName;
+ });
 }
