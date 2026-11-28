@@ -1,0 +1,105 @@
+{
+  "countryCode": "GermanLands",
+  "cultureCode": "German",
+  "chineseName": "德意志诸邦",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; not frequency data",
+  "maleNames": [
+    {
+      "name": "Johann",
+      "chineseName": "约翰",
+      "weight": 1
+    },
+    {
+      "name": "Georg",
+      "chineseName": "格奥尔格",
+      "weight": 1
+    },
+    {
+      "name": "Heinrich",
+      "chineseName": "海因里希",
+      "weight": 1
+    },
+    {
+      "name": "Friedrich",
+      "chineseName": "弗里德里希",
+      "weight": 1
+    },
+    {
+      "name": "Matthias",
+      "chineseName": "马蒂亚斯",
+      "weight": 1
+    },
+    {
+      "name": "Martin",
+      "chineseName": "马丁",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Anna",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Maria",
+      "chineseName": "玛丽亚",
+      "weight": 1
+    },
+    {
+      "name": "Elisabeth",
+      "chineseName": "伊丽莎白",
+      "weight": 1
+    },
+    {
+      "name": "Katharina",
+      "chineseName": "卡塔琳娜",
+      "weight": 1
+    },
+    {
+      "name": "Magdalena",
+      "chineseName": "玛格达莱娜",
+      "weight": 1
+    },
+    {
+      "name": "Barbara",
+      "chineseName": "芭芭拉",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Müller",
+      "chineseName": "米勒",
+      "weight": 1
+    },
+    {
+      "name": "Schmidt",
+      "chineseName": "施密特",
+      "weight": 1
+    },
+    {
+      "name": "Weber",
+      "chineseName": "韦伯",
+      "weight": 1
+    },
+    {
+      "name": "Fischer",
+      "chineseName": "费舍尔",
+      "weight": 1
+    },
+    {
+      "name": "Wagner",
+      "chineseName": "瓦格纳",
+      "weight": 1
+    },
+    {
+      "name": "Schneider",
+      "chineseName": "施奈德",
+      "weight": 1
+    }
+  ]
+}
