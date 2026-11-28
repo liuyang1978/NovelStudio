@@ -23,6 +23,8 @@ public class PersonGraphControl:UserControl
   PreviewMouseUp+=(s,e)=>{if(e.ChangedButton==MouseButton.Middle){drag=null;ReleaseMouseCapture();}};
   LostMouseCapture+=(s,e)=>drag=null;
  }
+ public NameDisplayMode DisplayMode {get;set;}=NameDisplayMode.Both;
+ public void ClearGraph(){canvas.Children.Clear();ResetView();}
  public void ResetView(){scale.ScaleX=scale.ScaleY=1;offset.X=offset.Y=0;}
  protected void Draw(IReadOnlyList<Person> people,IReadOnlyList<Relationship> edges,IReadOnlyDictionary<Guid,Point> positions,IReadOnlyDictionary<string,string> labels,Guid root)
  {
@@ -38,7 +40,7 @@ public class PersonGraphControl:UserControl
   foreach(var p in people)
   {
    if(!positions.TryGetValue(p.Id,out var pos))continue;
-   var button=new Button{Width=160,Height=62,Padding=new Thickness(4),Background=p.Id==root?Brushes.LightSkyBlue:Brushes.AliceBlue,Content=new TextBlock{Text=p.GetDisplayName(NameDisplayMode.Both)+"\n"+p.BirthYear+"年",TextAlignment=TextAlignment.Center,TextWrapping=TextWrapping.Wrap},ToolTip=p.City+" "+p.Occupation};
+   var button=new Button{Width=160,Height=62,Padding=new Thickness(4),Background=p.Id==root?Brushes.LightSkyBlue:Brushes.AliceBlue,Content=new TextBlock{Text=p.GetDisplayName(DisplayMode)+"\n"+p.BirthYear+"年",TextAlignment=TextAlignment.Center,TextWrapping=TextWrapping.Wrap},ToolTip=p.City+" "+p.Occupation};
    button.Click+=(s,e)=>PersonSelected?.Invoke(p);
    Canvas.SetLeft(button,pos.X-80);Canvas.SetTop(button,pos.Y-31);canvas.Children.Add(button);
   }
