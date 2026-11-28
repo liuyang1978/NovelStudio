@@ -81,6 +81,56 @@
       "name": "Peter",
       "chineseName": "彼得",
       "weight": 1
+    },
+    {
+      "name": "Edmund",
+      "chineseName": "埃德蒙",
+      "weight": 1
+    },
+    {
+      "name": "Walter",
+      "chineseName": "沃尔特",
+      "weight": 1
+    },
+    {
+      "name": "Anthony",
+      "chineseName": "安东尼",
+      "weight": 1
+    },
+    {
+      "name": "Benjamin",
+      "chineseName": "本杰明",
+      "weight": 1
+    },
+    {
+      "name": "Isaac",
+      "chineseName": "艾萨克",
+      "weight": 1
+    },
+    {
+      "name": "Daniel",
+      "chineseName": "丹尼尔",
+      "weight": 1
+    },
+    {
+      "name": "Matthew",
+      "chineseName": "马修",
+      "weight": 1
+    },
+    {
+      "name": "Nathaniel",
+      "chineseName": "纳撒尼尔",
+      "weight": 1
+    },
+    {
+      "name": "Philip",
+      "chineseName": "菲利普",
+      "weight": 1
+    },
+    {
+      "name": "Stephen",
+      "chineseName": "斯蒂芬",
+      "weight": 1
     }
   ],
   "femaleNames": [
@@ -158,6 +208,56 @@
       "name": "Judith",
       "chineseName": "朱迪思",
       "weight": 1
+    },
+    {
+      "name": "Abigail",
+      "chineseName": "阿比盖尔",
+      "weight": 1
+    },
+    {
+      "name": "Esther",
+      "chineseName": "埃丝特",
+      "weight": 1
+    },
+    {
+      "name": "Hannah",
+      "chineseName": "汉娜",
+      "weight": 1
+    },
+    {
+      "name": "Priscilla",
+      "chineseName": "普里西拉",
+      "weight": 1
+    },
+    {
+      "name": "Patience",
+      "chineseName": "佩兴斯",
+      "weight": 1
+    },
+    {
+      "name": "Grace",
+      "chineseName": "格蕾丝",
+      "weight": 1
+    },
+    {
+      "name": "Charity",
+      "chineseName": "查丽蒂",
+      "weight": 1
+    },
+    {
+      "name": "Deborah",
+      "chineseName": "黛博拉",
+      "weight": 1
+    },
+    {
+      "name": "Joanna",
+      "chineseName": "乔安娜",
+      "weight": 1
+    },
+    {
+      "name": "Frances",
+      "chineseName": "弗朗西丝",
+      "weight": 1
     }
   ],
   "familyNames": [
@@ -234,6 +334,56 @@
     {
       "name": "White",
       "chineseName": "怀特",
+      "weight": 1
+    },
+    {
+      "name": "Baker",
+      "chineseName": "贝克",
+      "weight": 1
+    },
+    {
+      "name": "Clark",
+      "chineseName": "克拉克",
+      "weight": 1
+    },
+    {
+      "name": "Hill",
+      "chineseName": "希尔",
+      "weight": 1
+    },
+    {
+      "name": "King",
+      "chineseName": "金",
+      "weight": 1
+    },
+    {
+      "name": "Moore",
+      "chineseName": "穆尔",
+      "weight": 1
+    },
+    {
+      "name": "Reed",
+      "chineseName": "里德",
+      "weight": 1
+    },
+    {
+      "name": "Shaw",
+      "chineseName": "肖",
+      "weight": 1
+    },
+    {
+      "name": "Ward",
+      "chineseName": "沃德",
+      "weight": 1
+    },
+    {
+      "name": "Webb",
+      "chineseName": "韦布",
+      "weight": 1
+    },
+    {
+      "name": "Hunt",
+      "chineseName": "亨特",
       "weight": 1
     }
   ]
