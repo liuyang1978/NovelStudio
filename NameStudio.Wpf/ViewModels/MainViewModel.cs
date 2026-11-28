@@ -165,4 +165,12 @@ public partial class MainViewModel(INameGenerator generator, IPersonRepository r
   RelationTypes.Clear();foreach(var t in await relationshipRepository.GetTypesAsync())RelationTypes.Add(t);
   Status="自定义关系已添加";
  });
+
+ public async Task<(IReadOnlyList<Person> People,IReadOnlyList<Relationship> Edges,IReadOnlyDictionary<string,string> Labels)> LoadGraphAsync()
+ {
+  var people=await repository.SearchAsync(WorldId);
+  var edges=await relationshipRepository.GetAllAsync(WorldId);
+  var labels=(await relationshipRepository.GetTypesAsync()).ToDictionary(t=>t.Id,t=>t.Name);
+  return (people,edges,labels);
+ }
 }
