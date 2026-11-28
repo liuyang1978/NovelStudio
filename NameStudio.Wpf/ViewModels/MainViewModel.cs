@@ -45,7 +45,7 @@ public partial class MainViewModel(INameGenerator generator, IPersonRepository r
   Busy=true;
   try
   {
-   foreach(var p in Generated.ToArray()){await repository.SaveAsync(p);Generated.Remove(p);}
+   await familyStore.SaveAsync(new FamilyPlan(Generated.ToArray(),Array.Empty<Relationship>()));Generated.Clear();
    await RefreshAsync();Status="生成结果已保存";
   }
   catch(Exception ex){Status="保存失败："+ex.Message;}
@@ -117,14 +117,22 @@ public partial class MainViewModel(INameGenerator generator, IPersonRepository r
   Status=$"找到 {FamilyPeople.Count} 人";
  });
  [RelayCommand]
- private void PreviewFamily()
+ private async Task PreviewFamilyAsync()
  {
   if(Busy||Founder==null)return;
-  plan=null;FamilyPreview.Clear();
-  try{plan=familyGenerator.Generate(Founder,HistoricalYear,Generations,ChildrenPerFamily,GenerateSpouses);
+  Busy=true;plan=null;FamilyPreview.Clear();
+  try{
+   var founder=Founder;
+   var edges=await relationshipRepository.GetByPersonAsync(founder.Id);
+   var spouses=edges.Where(r=>r.RelationshipTypeId=="spouse"&&(!r.StartYear.HasValue||r.StartYear<=HistoricalYear)&&(!r.EndYear.HasValue||r.EndYear>HistoricalYear)).ToArray();
+   if(spouses.Length>1)throw new InvalidOperationException("存在多个配偶，请先确认关系");
+   Person? spouse=null;
+   if(spouses.Length==1){var r=spouses[0];spouse=await repository.GetAsync(r.SourcePersonId==founder.Id?r.TargetPersonId:r.SourcePersonId);}
+   if(Founder?.Id!=founder.Id)return;
+   plan=familyGenerator.Generate(founder,HistoricalYear,Generations,ChildrenPerFamily,GenerateSpouses,spouse);
    foreach(var p in plan.People)FamilyPreview.Add(p);
    Status=$"预览：{plan.People.Count} 人，{plan.Relationships.Count} 条关系";
-  }catch(Exception ex){Status=ex.Message;}
+  }catch(Exception ex){Status=ex.Message;}finally{Busy=false;}
  }
  [RelayCommand]
  private Task SaveFamilyAsync()=>RunFamilyAsync(async()=>{
