@@ -26,6 +26,51 @@
       "name": "Hendrik",
       "chineseName": "亨德里克",
       "weight": 1
+    },
+    {
+      "name": "Cornelis",
+      "chineseName": "科内利斯",
+      "weight": 1
+    },
+    {
+      "name": "Jacob",
+      "chineseName": "雅各布",
+      "weight": 1
+    },
+    {
+      "name": "Dirk",
+      "chineseName": "迪尔克",
+      "weight": 1
+    },
+    {
+      "name": "Adriaen",
+      "chineseName": "阿德里安",
+      "weight": 1
+    },
+    {
+      "name": "Gerrit",
+      "chineseName": "赫里特",
+      "weight": 1
+    },
+    {
+      "name": "Maarten",
+      "chineseName": "马尔滕",
+      "weight": 1
+    },
+    {
+      "name": "Abraham",
+      "chineseName": "亚伯拉罕",
+      "weight": 1
+    },
+    {
+      "name": "Isaac",
+      "chineseName": "以撒",
+      "weight": 1
+    },
+    {
+      "name": "Claes",
+      "chineseName": "克拉斯",
+      "weight": 1
     }
   ],
   "femaleNames": [
@@ -48,6 +93,56 @@
       "name": "Elisabeth",
       "chineseName": "伊丽莎白",
       "weight": 1
+    },
+    {
+      "name": "Johanna",
+      "chineseName": "约翰娜",
+      "weight": 1
+    },
+    {
+      "name": "Geertruida",
+      "chineseName": "赫特鲁伊达",
+      "weight": 1
+    },
+    {
+      "name": "Neeltje",
+      "chineseName": "内尔切",
+      "weight": 1
+    },
+    {
+      "name": "Aaltje",
+      "chineseName": "阿尔切",
+      "weight": 1
+    },
+    {
+      "name": "Trijntje",
+      "chineseName": "特赖恩切",
+      "weight": 1
+    },
+    {
+      "name": "Lysbeth",
+      "chineseName": "莉斯贝特",
+      "weight": 1
+    },
+    {
+      "name": "Magdalena",
+      "chineseName": "玛格达莱娜",
+      "weight": 1
+    },
+    {
+      "name": "Sara",
+      "chineseName": "萨拉",
+      "weight": 1
+    },
+    {
+      "name": "Judith",
+      "chineseName": "朱迪特",
+      "weight": 1
+    },
+    {
+      "name": "Maritje",
+      "chineseName": "马里切",
+      "weight": 1
     }
   ],
   "familyNames": [
@@ -69,6 +164,56 @@
     {
       "name": "van Dijk",
       "chineseName": "范戴克",
+      "weight": 1
+    },
+    {
+      "name": "Visser",
+      "chineseName": "菲瑟",
+      "weight": 1
+    },
+    {
+      "name": "Smit",
+      "chineseName": "斯米特",
+      "weight": 1
+    },
+    {
+      "name": "De Jong",
+      "chineseName": "德容",
+      "weight": 1
+    },
+    {
+      "name": "Van der Meer",
+      "chineseName": "范德梅尔",
+      "weight": 1
+    },
+    {
+      "name": "Van Leeuwen",
+      "chineseName": "范莱文",
+      "weight": 1
+    },
+    {
+      "name": "Van den Berg",
+      "chineseName": "范登贝赫",
+      "weight": 1
+    },
+    {
+      "name": "De Boer",
+      "chineseName": "德布尔",
+      "weight": 1
+    },
+    {
+      "name": "Van der Velde",
+      "chineseName": "范德费尔德",
+      "weight": 1
+    },
+    {
+      "name": "Van der Linde",
+      "chineseName": "范德林德",
+      "weight": 1
+    },
+    {
+      "name": "Brouwer",
+      "chineseName": "布劳尔",
       "weight": 1
     }
   ]
