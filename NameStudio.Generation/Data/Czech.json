@@ -1,0 +1,105 @@
+{
+  "countryCode": "Bohemia",
+  "cultureCode": "Czech",
+  "chineseName": "波希米亚",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style sample; modern spelling and simplified social conventions; geographic bynames are not hereditary surnames",
+  "maleNames": [
+    {
+      "name": "Jan",
+      "chineseName": "扬",
+      "weight": 1
+    },
+    {
+      "name": "Václav",
+      "chineseName": "瓦茨拉夫",
+      "weight": 1
+    },
+    {
+      "name": "Jiří",
+      "chineseName": "伊日",
+      "weight": 1
+    },
+    {
+      "name": "Matěj",
+      "chineseName": "马捷伊",
+      "weight": 1
+    },
+    {
+      "name": "Pavel",
+      "chineseName": "帕维尔",
+      "weight": 1
+    },
+    {
+      "name": "Jakub",
+      "chineseName": "雅库布",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Anna",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Kateřina",
+      "chineseName": "卡特日娜",
+      "weight": 1
+    },
+    {
+      "name": "Alžběta",
+      "chineseName": "阿尔日别塔",
+      "weight": 1
+    },
+    {
+      "name": "Barbora",
+      "chineseName": "芭尔博拉",
+      "weight": 1
+    },
+    {
+      "name": "Marie",
+      "chineseName": "玛丽",
+      "weight": 1
+    },
+    {
+      "name": "Magdaléna",
+      "chineseName": "玛格达莱娜",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Novák",
+      "chineseName": "诺瓦克",
+      "weight": 1
+    },
+    {
+      "name": "Svoboda",
+      "chineseName": "斯沃博达",
+      "weight": 1
+    },
+    {
+      "name": "Dvořák",
+      "chineseName": "德沃夏克",
+      "weight": 1
+    },
+    {
+      "name": "Černý",
+      "chineseName": "切尔尼",
+      "weight": 1
+    },
+    {
+      "name": "Procházka",
+      "chineseName": "普罗哈兹卡",
+      "weight": 1
+    },
+    {
+      "name": "Král",
+      "chineseName": "克拉尔",
+      "weight": 1
+    }
+  ]
+}
