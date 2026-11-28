@@ -18,6 +18,8 @@ public partial class App:Application
    services.AddSingleton<IPersonRepository,PersonRepository>();
    services.AddSingleton<IWorldRepository,WorldRepository>();
    services.AddSingleton<IRelationshipRepository,RelationshipRepository>();
+   services.AddSingleton(_=>new NameStudio.Generation.JsonNameCatalog(System.IO.Path.Combine(AppContext.BaseDirectory,"Data")));
+   services.AddSingleton<INameGenerator,NameStudio.Generation.NameGenerator>();
    services.AddSingleton<MainWindow>();
    provider=services.BuildServiceProvider();
    await provider.GetRequiredService<DatabaseInitializer>().InitializeAsync();
