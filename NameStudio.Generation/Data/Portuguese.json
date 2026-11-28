@@ -1,0 +1,105 @@
+{
+  "countryCode": "Portugal",
+  "cultureCode": "Portuguese",
+  "chineseName": "葡萄牙",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; not frequency data",
+  "maleNames": [
+    {
+      "name": "João",
+      "chineseName": "若昂",
+      "weight": 1
+    },
+    {
+      "name": "Manuel",
+      "chineseName": "曼努埃尔",
+      "weight": 1
+    },
+    {
+      "name": "António",
+      "chineseName": "安东尼奥",
+      "weight": 1
+    },
+    {
+      "name": "Pedro",
+      "chineseName": "佩德罗",
+      "weight": 1
+    },
+    {
+      "name": "Francisco",
+      "chineseName": "弗朗西斯科",
+      "weight": 1
+    },
+    {
+      "name": "Diogo",
+      "chineseName": "迪奥戈",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Maria",
+      "chineseName": "玛丽亚",
+      "weight": 1
+    },
+    {
+      "name": "Ana",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Isabel",
+      "chineseName": "伊莎贝尔",
+      "weight": 1
+    },
+    {
+      "name": "Catarina",
+      "chineseName": "卡塔琳娜",
+      "weight": 1
+    },
+    {
+      "name": "Beatriz",
+      "chineseName": "贝阿特丽斯",
+      "weight": 1
+    },
+    {
+      "name": "Leonor",
+      "chineseName": "莱奥诺尔",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Silva",
+      "chineseName": "席尔瓦",
+      "weight": 1
+    },
+    {
+      "name": "Pereira",
+      "chineseName": "佩雷拉",
+      "weight": 1
+    },
+    {
+      "name": "Costa",
+      "chineseName": "科斯塔",
+      "weight": 1
+    },
+    {
+      "name": "Rodrigues",
+      "chineseName": "罗德里格斯",
+      "weight": 1
+    },
+    {
+      "name": "Ferreira",
+      "chineseName": "费雷拉",
+      "weight": 1
+    },
+    {
+      "name": "Sousa",
+      "chineseName": "索萨",
+      "weight": 1
+    }
+  ]
+}
