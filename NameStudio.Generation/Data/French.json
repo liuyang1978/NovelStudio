@@ -71,6 +71,46 @@
       "name": "Michel",
       "chineseName": "米歇尔",
       "weight": 1
+    },
+    {
+      "name": "René",
+      "chineseName": "勒内",
+      "weight": 1
+    },
+    {
+      "name": "André",
+      "chineseName": "安德烈",
+      "weight": 1
+    },
+    {
+      "name": "Denis",
+      "chineseName": "德尼",
+      "weight": 1
+    },
+    {
+      "name": "Gabriel",
+      "chineseName": "加布里埃尔",
+      "weight": 1
+    },
+    {
+      "name": "Mathieu",
+      "chineseName": "马蒂厄",
+      "weight": 1
+    },
+    {
+      "name": "Paul",
+      "chineseName": "保罗",
+      "weight": 1
+    },
+    {
+      "name": "Philippe",
+      "chineseName": "菲利普",
+      "weight": 1
+    },
+    {
+      "name": "Simon",
+      "chineseName": "西蒙",
+      "weight": 1
     }
   ],
   "femaleNames": [
@@ -137,6 +177,46 @@
     {
       "name": "Judith",
       "chineseName": "朱迪特",
+      "weight": 1
+    },
+    {
+      "name": "Agathe",
+      "chineseName": "阿加特",
+      "weight": 1
+    },
+    {
+      "name": "Agnès",
+      "chineseName": "阿涅丝",
+      "weight": 1
+    },
+    {
+      "name": "Barbe",
+      "chineseName": "巴尔布",
+      "weight": 1
+    },
+    {
+      "name": "Brigitte",
+      "chineseName": "布丽吉特",
+      "weight": 1
+    },
+    {
+      "name": "Éléonore",
+      "chineseName": "埃莱奥诺尔",
+      "weight": 1
+    },
+    {
+      "name": "Geneviève",
+      "chineseName": "热纳维耶芙",
+      "weight": 1
+    },
+    {
+      "name": "Marthe",
+      "chineseName": "玛尔特",
+      "weight": 1
+    },
+    {
+      "name": "Thérèse",
+      "chineseName": "泰蕾兹",
       "weight": 1
     }
   ],
@@ -209,6 +289,56 @@
     {
       "name": "Legrand",
       "chineseName": "勒格朗",
+      "weight": 1
+    },
+    {
+      "name": "Lefebvre",
+      "chineseName": "勒费弗尔",
+      "weight": 1
+    },
+    {
+      "name": "Morel",
+      "chineseName": "莫雷尔",
+      "weight": 1
+    },
+    {
+      "name": "Roux",
+      "chineseName": "鲁",
+      "weight": 1
+    },
+    {
+      "name": "David",
+      "chineseName": "达维德",
+      "weight": 1
+    },
+    {
+      "name": "Bertrand",
+      "chineseName": "贝特朗",
+      "weight": 1
+    },
+    {
+      "name": "Vincent",
+      "chineseName": "樊尚",
+      "weight": 1
+    },
+    {
+      "name": "Fournier",
+      "chineseName": "富尼耶",
+      "weight": 1
+    },
+    {
+      "name": "Girard",
+      "chineseName": "吉拉尔",
+      "weight": 1
+    },
+    {
+      "name": "Bonnet",
+      "chineseName": "博内",
+      "weight": 1
+    },
+    {
+      "name": "Fontaine",
+      "chineseName": "丰泰纳",
       "weight": 1
     }
   ]
