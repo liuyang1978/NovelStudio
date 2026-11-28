@@ -17,9 +17,25 @@ public sealed class NameGenerator(JsonNameCatalog catalog):INameGenerator
    var gender=r.Gender==Gender.Unknown?(Random.Shared.Next(2)==0?Gender.Male:Gender.Female):r.Gender;
    var given=Pick(gender==Gender.Male?c.MaleNames:c.FemaleNames);
    var family=string.IsNullOrWhiteSpace(r.FamilyName)?Pick(c.FamilyNames):new NamePart{Name=r.FamilyName!,ChineseName=r.ChineseFamilyName!};
+   family=AdjustFamily(c.CultureCode,gender,family);
    result.Add(new Person{WorldId=r.WorldId,Gender=gender,BirthYear=r.HistoricalYear-r.Age,CountryCode=c.CountryCode,CultureCode=c.CultureCode,City=r.City,GivenName=given.Name,ChineseGivenName=given.ChineseName,FamilyName=family.Name,ChineseFamilyName=family.ChineseName,FullName=Join(given.Name,family.Name,c.Separator,c.FamilyNameFirst),ChineseName=Join(given.ChineseName,family.ChineseName,c.ChineseSeparator,c.FamilyNameFirst)});
   }
   return result;
+ }
+ private static NamePart AdjustFamily(string culture,Gender gender,NamePart part)
+ {
+  string n=part.Name,zh=part.ChineseName;
+  if(culture=="Russian")
+  {
+   if(gender==Gender.Female&&(n.EndsWith("ов")||n.EndsWith("ев")||n.EndsWith("ин"))){n+="а";zh=zh.EndsWith("夫")?zh[..^1]+"娃":zh+"娜";}
+   else if(gender==Gender.Male&&(n.EndsWith("ова")||n.EndsWith("ева")||n.EndsWith("ина"))){n=n[..^1];if(zh.EndsWith("娃"))zh=zh[..^1]+"夫";else if(zh.EndsWith("娜"))zh=zh[..^1];}
+  }
+  if(culture=="Polish")
+  {
+   if(gender==Gender.Female&&(n.EndsWith("ski")||n.EndsWith("cki"))){n=n[..^1]+"a";if(zh.EndsWith("基"))zh=zh[..^1]+"卡";}
+   else if(gender==Gender.Male&&(n.EndsWith("ska")||n.EndsWith("cka"))){n=n[..^1]+"i";if(zh.EndsWith("卡"))zh=zh[..^1]+"基";}
+  }
+  return new NamePart{Name=n,ChineseName=zh,Weight=part.Weight};
  }
  private static string Join(string given,string family,string separator,bool first)=>first?family+separator+given:given+separator+family;
  private static NamePart Pick(List<NamePart> parts)
