@@ -1,0 +1,105 @@
+{
+  "countryCode": "Vietnam",
+  "cultureCode": "Vietnamese",
+  "chineseName": "越南",
+  "familyNameFirst": true,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style sample; modern spelling and simplified social conventions; geographic bynames are not hereditary surnames",
+  "maleNames": [
+    {
+      "name": "Văn",
+      "chineseName": "文",
+      "weight": 1
+    },
+    {
+      "name": "Đức",
+      "chineseName": "德",
+      "weight": 1
+    },
+    {
+      "name": "Minh",
+      "chineseName": "明",
+      "weight": 1
+    },
+    {
+      "name": "Phúc",
+      "chineseName": "福",
+      "weight": 1
+    },
+    {
+      "name": "Nhân",
+      "chineseName": "仁",
+      "weight": 1
+    },
+    {
+      "name": "Trung",
+      "chineseName": "忠",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Lan",
+      "chineseName": "兰",
+      "weight": 1
+    },
+    {
+      "name": "Ngọc",
+      "chineseName": "玉",
+      "weight": 1
+    },
+    {
+      "name": "Mai",
+      "chineseName": "梅",
+      "weight": 1
+    },
+    {
+      "name": "Hoa",
+      "chineseName": "花",
+      "weight": 1
+    },
+    {
+      "name": "Liên",
+      "chineseName": "莲",
+      "weight": 1
+    },
+    {
+      "name": "Hạnh",
+      "chineseName": "幸",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Nguyễn",
+      "chineseName": "阮",
+      "weight": 1
+    },
+    {
+      "name": "Trần",
+      "chineseName": "陈",
+      "weight": 1
+    },
+    {
+      "name": "Lê",
+      "chineseName": "黎",
+      "weight": 1
+    },
+    {
+      "name": "Phạm",
+      "chineseName": "范",
+      "weight": 1
+    },
+    {
+      "name": "Đỗ",
+      "chineseName": "杜",
+      "weight": 1
+    },
+    {
+      "name": "Vũ",
+      "chineseName": "武",
+      "weight": 1
+    }
+  ]
+}
