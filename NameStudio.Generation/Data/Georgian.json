@@ -1,0 +1,105 @@
+{
+  "countryCode": "Georgia",
+  "cultureCode": "Georgian",
+  "chineseName": "格鲁吉亚",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style sample; modern spelling and simplified social conventions; geographic bynames are not hereditary surnames",
+  "maleNames": [
+    {
+      "name": "გიორგი",
+      "chineseName": "吉奥尔吉",
+      "weight": 1
+    },
+    {
+      "name": "დავით",
+      "chineseName": "达维特",
+      "weight": 1
+    },
+    {
+      "name": "ალექსანდრე",
+      "chineseName": "亚历山德雷",
+      "weight": 1
+    },
+    {
+      "name": "ლევან",
+      "chineseName": "列万",
+      "weight": 1
+    },
+    {
+      "name": "ვახტანგ",
+      "chineseName": "瓦赫坦格",
+      "weight": 1
+    },
+    {
+      "name": "თეიმურაზ",
+      "chineseName": "泰穆拉兹",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "თამარ",
+      "chineseName": "塔玛尔",
+      "weight": 1
+    },
+    {
+      "name": "ქეთევან",
+      "chineseName": "凯特万",
+      "weight": 1
+    },
+    {
+      "name": "მარიამ",
+      "chineseName": "玛丽亚姆",
+      "weight": 1
+    },
+    {
+      "name": "ანა",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "ნინო",
+      "chineseName": "尼诺",
+      "weight": 1
+    },
+    {
+      "name": "ელენე",
+      "chineseName": "埃莱内",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "ბაგრატიონი",
+      "chineseName": "巴格拉季奥尼",
+      "weight": 1
+    },
+    {
+      "name": "დადიანი",
+      "chineseName": "达迪亚尼",
+      "weight": 1
+    },
+    {
+      "name": "გურიელი",
+      "chineseName": "古里埃利",
+      "weight": 1
+    },
+    {
+      "name": "აბაშიძე",
+      "chineseName": "阿巴希泽",
+      "weight": 1
+    },
+    {
+      "name": "ორბელიანი",
+      "chineseName": "奥尔别利亚尼",
+      "weight": 1
+    },
+    {
+      "name": "ჩხეიძე",
+      "chineseName": "奇赫伊泽",
+      "weight": 1
+    }
+  ]
+}
