@@ -36,6 +36,56 @@
       "name": "Archibald",
       "chineseName": "阿奇博尔德",
       "weight": 1
+    },
+    {
+      "name": "William",
+      "chineseName": "威廉",
+      "weight": 1
+    },
+    {
+      "name": "John",
+      "chineseName": "约翰",
+      "weight": 1
+    },
+    {
+      "name": "Thomas",
+      "chineseName": "托马斯",
+      "weight": 1
+    },
+    {
+      "name": "George",
+      "chineseName": "乔治",
+      "weight": 1
+    },
+    {
+      "name": "Hugh",
+      "chineseName": "休",
+      "weight": 1
+    },
+    {
+      "name": "Patrick",
+      "chineseName": "帕特里克",
+      "weight": 1
+    },
+    {
+      "name": "Malcolm",
+      "chineseName": "马尔科姆",
+      "weight": 1
+    },
+    {
+      "name": "Duncan",
+      "chineseName": "邓肯",
+      "weight": 1
+    },
+    {
+      "name": "Donald",
+      "chineseName": "唐纳德",
+      "weight": 1
+    },
+    {
+      "name": "Angus",
+      "chineseName": "安格斯",
+      "weight": 1
     }
   ],
   "femaleNames": [
@@ -68,6 +118,51 @@
       "name": "Jean",
       "chineseName": "琼",
       "weight": 1
+    },
+    {
+      "name": "Mary",
+      "chineseName": "玛丽",
+      "weight": 1
+    },
+    {
+      "name": "Anne",
+      "chineseName": "安妮",
+      "weight": 1
+    },
+    {
+      "name": "Katherine",
+      "chineseName": "凯瑟琳",
+      "weight": 1
+    },
+    {
+      "name": "Helen",
+      "chineseName": "海伦",
+      "weight": 1
+    },
+    {
+      "name": "Christian",
+      "chineseName": "克里斯蒂安",
+      "weight": 1
+    },
+    {
+      "name": "Marion",
+      "chineseName": "玛丽昂",
+      "weight": 1
+    },
+    {
+      "name": "Elspeth",
+      "chineseName": "埃尔斯佩思",
+      "weight": 1
+    },
+    {
+      "name": "Grizel",
+      "chineseName": "格里泽尔",
+      "weight": 1
+    },
+    {
+      "name": "Barbara",
+      "chineseName": "芭芭拉",
+      "weight": 1
     }
   ],
   "familyNames": [
@@ -99,6 +194,56 @@
     {
       "name": "Fraser",
       "chineseName": "弗雷泽",
+      "weight": 1
+    },
+    {
+      "name": "Douglas",
+      "chineseName": "道格拉斯",
+      "weight": 1
+    },
+    {
+      "name": "Grant",
+      "chineseName": "格兰特",
+      "weight": 1
+    },
+    {
+      "name": "Gordon",
+      "chineseName": "戈登",
+      "weight": 1
+    },
+    {
+      "name": "Murray",
+      "chineseName": "默里",
+      "weight": 1
+    },
+    {
+      "name": "MacKenzie",
+      "chineseName": "麦肯齐",
+      "weight": 1
+    },
+    {
+      "name": "MacLean",
+      "chineseName": "麦克莱恩",
+      "weight": 1
+    },
+    {
+      "name": "Ross",
+      "chineseName": "罗斯",
+      "weight": 1
+    },
+    {
+      "name": "Robertson",
+      "chineseName": "罗伯逊",
+      "weight": 1
+    },
+    {
+      "name": "Sinclair",
+      "chineseName": "辛克莱",
+      "weight": 1
+    },
+    {
+      "name": "Hamilton",
+      "chineseName": "汉密尔顿",
       "weight": 1
     }
   ]
