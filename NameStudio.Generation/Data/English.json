@@ -1,0 +1,90 @@
+{
+  "countryCode": "England",
+  "cultureCode": "English",
+  "chineseName": "英格兰",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified development sample; simplified naming rules",
+  "maleNames": [
+    {
+      "name": "William",
+      "chineseName": "威廉",
+      "weight": 1
+    },
+    {
+      "name": "John",
+      "chineseName": "约翰",
+      "weight": 1
+    },
+    {
+      "name": "Thomas",
+      "chineseName": "托马斯",
+      "weight": 1
+    },
+    {
+      "name": "Edward",
+      "chineseName": "爱德华",
+      "weight": 1
+    },
+    {
+      "name": "Richard",
+      "chineseName": "理查德",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Mary",
+      "chineseName": "玛丽",
+      "weight": 1
+    },
+    {
+      "name": "Anne",
+      "chineseName": "安妮",
+      "weight": 1
+    },
+    {
+      "name": "Elizabeth",
+      "chineseName": "伊丽莎白",
+      "weight": 1
+    },
+    {
+      "name": "Sarah",
+      "chineseName": "莎拉",
+      "weight": 1
+    },
+    {
+      "name": "Margaret",
+      "chineseName": "玛格丽特",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Carter",
+      "chineseName": "卡特",
+      "weight": 1
+    },
+    {
+      "name": "Smith",
+      "chineseName": "史密斯",
+      "weight": 1
+    },
+    {
+      "name": "Bennett",
+      "chineseName": "贝内特",
+      "weight": 1
+    },
+    {
+      "name": "Clarke",
+      "chineseName": "克拉克",
+      "weight": 1
+    },
+    {
+      "name": "Taylor",
+      "chineseName": "泰勒",
+      "weight": 1
+    }
+  ]
+}
