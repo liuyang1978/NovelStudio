@@ -1,0 +1,105 @@
+{
+  "countryCode": "Sweden",
+  "cultureCode": "Swedish",
+  "chineseName": "瑞典",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; not frequency data",
+  "maleNames": [
+    {
+      "name": "Erik",
+      "chineseName": "埃里克",
+      "weight": 1
+    },
+    {
+      "name": "Johan",
+      "chineseName": "约翰",
+      "weight": 1
+    },
+    {
+      "name": "Anders",
+      "chineseName": "安德斯",
+      "weight": 1
+    },
+    {
+      "name": "Per",
+      "chineseName": "佩尔",
+      "weight": 1
+    },
+    {
+      "name": "Lars",
+      "chineseName": "拉尔斯",
+      "weight": 1
+    },
+    {
+      "name": "Nils",
+      "chineseName": "尼尔斯",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Karin",
+      "chineseName": "卡琳",
+      "weight": 1
+    },
+    {
+      "name": "Anna",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Ingeborg",
+      "chineseName": "英厄堡",
+      "weight": 1
+    },
+    {
+      "name": "Kristina",
+      "chineseName": "克里斯蒂娜",
+      "weight": 1
+    },
+    {
+      "name": "Margareta",
+      "chineseName": "玛格丽塔",
+      "weight": 1
+    },
+    {
+      "name": "Brita",
+      "chineseName": "布丽塔",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Andersson",
+      "chineseName": "安德松",
+      "weight": 1
+    },
+    {
+      "name": "Eriksson",
+      "chineseName": "埃里克松",
+      "weight": 1
+    },
+    {
+      "name": "Johansson",
+      "chineseName": "约翰松",
+      "weight": 1
+    },
+    {
+      "name": "Persson",
+      "chineseName": "佩尔松",
+      "weight": 1
+    },
+    {
+      "name": "Larsson",
+      "chineseName": "拉尔松",
+      "weight": 1
+    },
+    {
+      "name": "Nilsson",
+      "chineseName": "尼尔松",
+      "weight": 1
+    }
+  ]
+}
