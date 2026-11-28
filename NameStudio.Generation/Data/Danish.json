@@ -1,0 +1,105 @@
+{
+  "countryCode": "Denmark",
+  "cultureCode": "Danish",
+  "chineseName": "丹麦",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; not frequency data",
+  "maleNames": [
+    {
+      "name": "Hans",
+      "chineseName": "汉斯",
+      "weight": 1
+    },
+    {
+      "name": "Jens",
+      "chineseName": "延斯",
+      "weight": 1
+    },
+    {
+      "name": "Niels",
+      "chineseName": "尼尔斯",
+      "weight": 1
+    },
+    {
+      "name": "Peder",
+      "chineseName": "佩德尔",
+      "weight": 1
+    },
+    {
+      "name": "Christian",
+      "chineseName": "克里斯蒂安",
+      "weight": 1
+    },
+    {
+      "name": "Anders",
+      "chineseName": "安德斯",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Anne",
+      "chineseName": "安妮",
+      "weight": 1
+    },
+    {
+      "name": "Karen",
+      "chineseName": "卡伦",
+      "weight": 1
+    },
+    {
+      "name": "Maren",
+      "chineseName": "玛伦",
+      "weight": 1
+    },
+    {
+      "name": "Kirsten",
+      "chineseName": "基尔斯滕",
+      "weight": 1
+    },
+    {
+      "name": "Mette",
+      "chineseName": "梅特",
+      "weight": 1
+    },
+    {
+      "name": "Bodil",
+      "chineseName": "博迪尔",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Hansen",
+      "chineseName": "汉森",
+      "weight": 1
+    },
+    {
+      "name": "Jensen",
+      "chineseName": "延森",
+      "weight": 1
+    },
+    {
+      "name": "Nielsen",
+      "chineseName": "尼尔森",
+      "weight": 1
+    },
+    {
+      "name": "Pedersen",
+      "chineseName": "佩德森",
+      "weight": 1
+    },
+    {
+      "name": "Andersen",
+      "chineseName": "安德森",
+      "weight": 1
+    },
+    {
+      "name": "Christensen",
+      "chineseName": "克里斯滕森",
+      "weight": 1
+    }
+  ]
+}
