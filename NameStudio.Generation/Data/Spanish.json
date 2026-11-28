@@ -1,0 +1,75 @@
+{
+  "countryCode": "Spain",
+  "cultureCode": "Spanish",
+  "chineseName": "西班牙",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified development sample; simplified naming rules",
+  "maleNames": [
+    {
+      "name": "Juan",
+      "chineseName": "胡安",
+      "weight": 1
+    },
+    {
+      "name": "Diego",
+      "chineseName": "迭戈",
+      "weight": 1
+    },
+    {
+      "name": "Francisco",
+      "chineseName": "弗朗西斯科",
+      "weight": 1
+    },
+    {
+      "name": "Pedro",
+      "chineseName": "佩德罗",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "María",
+      "chineseName": "玛丽亚",
+      "weight": 1
+    },
+    {
+      "name": "Ana",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Isabel",
+      "chineseName": "伊莎贝尔",
+      "weight": 1
+    },
+    {
+      "name": "Catalina",
+      "chineseName": "卡塔利娜",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "García",
+      "chineseName": "加西亚",
+      "weight": 1
+    },
+    {
+      "name": "López",
+      "chineseName": "洛佩斯",
+      "weight": 1
+    },
+    {
+      "name": "Martínez",
+      "chineseName": "马丁内斯",
+      "weight": 1
+    },
+    {
+      "name": "Ruiz",
+      "chineseName": "鲁伊斯",
+      "weight": 1
+    }
+  ]
+}
