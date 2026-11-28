@@ -1,0 +1,105 @@
+{
+  "countryCode": "Ireland",
+  "cultureCode": "Irish",
+  "chineseName": "爱尔兰",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style sample; modern spelling and simplified social conventions; geographic bynames are not hereditary surnames",
+  "maleNames": [
+    {
+      "name": "Seán",
+      "chineseName": "肖恩",
+      "weight": 1
+    },
+    {
+      "name": "Domhnall",
+      "chineseName": "多纳尔",
+      "weight": 1
+    },
+    {
+      "name": "Aodh",
+      "chineseName": "休",
+      "weight": 1
+    },
+    {
+      "name": "Eoghan",
+      "chineseName": "欧文",
+      "weight": 1
+    },
+    {
+      "name": "Conchobhar",
+      "chineseName": "康纳",
+      "weight": 1
+    },
+    {
+      "name": "Brian",
+      "chineseName": "布赖恩",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Máire",
+      "chineseName": "玛丽",
+      "weight": 1
+    },
+    {
+      "name": "Brighid",
+      "chineseName": "布里吉德",
+      "weight": 1
+    },
+    {
+      "name": "Caitríona",
+      "chineseName": "卡特里娜",
+      "weight": 1
+    },
+    {
+      "name": "Nóra",
+      "chineseName": "诺拉",
+      "weight": 1
+    },
+    {
+      "name": "Gráinne",
+      "chineseName": "格拉妮",
+      "weight": 1
+    },
+    {
+      "name": "Eibhlín",
+      "chineseName": "艾芙琳",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Ó Néill",
+      "chineseName": "奥尼尔",
+      "weight": 1
+    },
+    {
+      "name": "Ó Briain",
+      "chineseName": "奥布赖恩",
+      "weight": 1
+    },
+    {
+      "name": "Ó Conchobhair",
+      "chineseName": "奥康纳",
+      "weight": 1
+    },
+    {
+      "name": "Mac Cárthaigh",
+      "chineseName": "麦卡锡",
+      "weight": 1
+    },
+    {
+      "name": "Ó Domhnaill",
+      "chineseName": "奥唐奈",
+      "weight": 1
+    },
+    {
+      "name": "Ó Súilleabháin",
+      "chineseName": "奥沙利文",
+      "weight": 1
+    }
+  ]
+}
