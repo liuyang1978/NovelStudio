@@ -1,0 +1,75 @@
+{
+  "countryCode": "Netherlands",
+  "cultureCode": "Dutch",
+  "chineseName": "尼德兰",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified development sample; simplified naming rules",
+  "maleNames": [
+    {
+      "name": "Jan",
+      "chineseName": "扬",
+      "weight": 1
+    },
+    {
+      "name": "Pieter",
+      "chineseName": "彼得",
+      "weight": 1
+    },
+    {
+      "name": "Willem",
+      "chineseName": "威廉",
+      "weight": 1
+    },
+    {
+      "name": "Hendrik",
+      "chineseName": "亨德里克",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Maria",
+      "chineseName": "玛丽亚",
+      "weight": 1
+    },
+    {
+      "name": "Anna",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Catharina",
+      "chineseName": "卡塔琳娜",
+      "weight": 1
+    },
+    {
+      "name": "Elisabeth",
+      "chineseName": "伊丽莎白",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "de Vries",
+      "chineseName": "德弗里斯",
+      "weight": 1
+    },
+    {
+      "name": "Jansen",
+      "chineseName": "扬森",
+      "weight": 1
+    },
+    {
+      "name": "Bakker",
+      "chineseName": "巴克",
+      "weight": 1
+    },
+    {
+      "name": "van Dijk",
+      "chineseName": "范戴克",
+      "weight": 1
+    }
+  ]
+}
