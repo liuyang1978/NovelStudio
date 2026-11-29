@@ -3,7 +3,21 @@
   <Border DockPanel.Dock="Top" Background="#172554" Padding="22,14"><TextBlock Text="NameStudio  |  历史人物与家族" Foreground="White" FontSize="23"/></Border>
   <Border DockPanel.Dock="Bottom" Background="White" Padding="16,10"><TextBlock Text="{Binding Status}" TextWrapping="Wrap"/></Border>
   <TabControl TabStripPlacement="Left" Margin="12" Padding="16">
-   <TabItem Header="  人名生成  ">
+   <TabControl.ItemContainerStyle>
+    <Style TargetType="{x:Type TabItem}">
+     <Setter Property="Height" Value="52"/>
+     <Setter Property="MinWidth" Value="136"/>
+     <Setter Property="Padding" Value="12,8"/>
+     <Setter Property="HeaderTemplate">
+      <Setter.Value>
+       <DataTemplate>
+        <TextBlock Text="{Binding}" FontSize="18" FontWeight="SemiBold" TextAlignment="Center" VerticalAlignment="Center"/>
+       </DataTemplate>
+      </Setter.Value>
+     </Setter>
+    </Style>
+   </TabControl.ItemContainerStyle>
+   <TabItem Header="人名生成">
     <Grid Margin="8">
      <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
      <WrapPanel>
@@ -18,7 +32,7 @@
      <DataGrid Grid.Row="2" ItemsSource="{Binding Generated}" IsReadOnly="True"><DataGrid.Columns><DataGridTextColumn Header="中文姓名" Binding="{Binding ChineseName}" Width="*"/><DataGridTextColumn Header="原文姓名" Binding="{Binding FullName}" Width="*"/><DataGridTextColumn Header="性别" Binding="{Binding Gender}" Width="80" IsReadOnly="True"/><DataGridTextColumn Header="出生年" Binding="{Binding BirthYear}" Width="85"/><DataGridTextColumn Header="城市" Binding="{Binding City}" Width="*"/></DataGrid.Columns></DataGrid>
     </Grid>
    </TabItem>
-   <TabItem Header="  人物管理  ">
+   <TabItem Header="人物管理">
     <Grid Margin="8">
      <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
      <StackPanel Orientation="Horizontal" Margin="0,0,0,12"><TextBox Width="250" Text="{Binding Keyword,UpdateSourceTrigger=PropertyChanged}"/><Button Content="查询" Command="{Binding SearchCommand}" Margin="8,0,0,0"/></StackPanel>
@@ -37,23 +51,23 @@
      </StackPanel>
     </Grid>
    </TabItem>
-   <TabItem Header="  家族生成  ">
+   <TabItem Header="家族生成">
 <Grid Margin="8"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
 <StackPanel><TextBlock Text="选择家族起点（已保存人物）"/><WrapPanel Margin="0,8"><TextBox Width="180" Text="{Binding FamilyKeyword}"/><Button Content="查询人物" Command="{Binding LoadFamilyPeopleCommand}"/><ComboBox Width="280" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding Founder}" DisplayMemberPath="ChineseName"/></WrapPanel>
 <WrapPanel><StackPanel Width="100" Margin="0,0,12,8"><TextBlock Text="历史年份"/><TextBox Text="{Binding HistoricalYear}"/></StackPanel><StackPanel Width="100" Margin="0,0,12,8"><TextBlock Text="后代层数"/><TextBox Text="{Binding Generations}"/></StackPanel><StackPanel Width="100" Margin="0,0,12,8"><TextBlock Text="子女数量"/><TextBox Text="{Binding ChildrenPerFamily}"/></StackPanel><CheckBox Content="生成配偶" IsChecked="{Binding GenerateSpouses}" VerticalAlignment="Center"/></WrapPanel></StackPanel>
 <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,8"><Button Content="预览家族" Command="{Binding PreviewFamilyCommand}" Style="{StaticResource PrimaryButton}"/><Button Content="确认保存" Command="{Binding SaveFamilyCommand}"/></StackPanel>
 <DataGrid Grid.Row="2" ItemsSource="{Binding FamilyPreview}" IsReadOnly="True"><DataGrid.Columns><DataGridTextColumn Header="中文姓名" Binding="{Binding ChineseName}" Width="*"/><DataGridTextColumn Header="原文姓名" Binding="{Binding FullName}" Width="*"/><DataGridTextColumn Header="出生年" Binding="{Binding BirthYear}" Width="100"/></DataGrid.Columns></DataGrid>
 </Grid></TabItem>
-<TabItem Header="  关系管理  "><Grid Margin="8"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions><StackPanel>
+<TabItem Header="关系管理"><Grid Margin="8"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions><StackPanel>
 <TextBlock Text="选择人物及关联对象（关系名称表示左侧人物的角色）" FontWeight="Bold"/>
 <WrapPanel Margin="0,8"><TextBox Width="160" Text="{Binding FamilyKeyword}"/><Button Content="查询人物" Command="{Binding LoadFamilyPeopleCommand}"/></WrapPanel>
 <WrapPanel Margin="0,8"><ComboBox Width="210" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding Founder}" DisplayMemberPath="ChineseName"/><ComboBox Width="120" ItemsSource="{Binding RelationTypes}" SelectedItem="{Binding RelationType}" DisplayMemberPath="Name"/><ComboBox Width="210" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding RelationTarget}" DisplayMemberPath="ChineseName"/><Button Content="建立关系" Command="{Binding AddRelationCommand}"/></WrapPanel>
 <WrapPanel Margin="0,8"><TextBox Width="100" Text="{Binding CustomRole}" ToolTip="正向关系名称"/><TextBox Width="100" Text="{Binding InverseRole}" ToolTip="反向关系名称"/><Button Content="新增自定义关系类型" Command="{Binding AddCustomTypeCommand}"/></WrapPanel>
 <WrapPanel Margin="0,8"><Button Content="查看直接关系" Command="{Binding LoadRelationsCommand}"/><Button Content="删除选中关系" Command="{Binding DeleteRelationCommand}"/></WrapPanel></StackPanel>
 <DataGrid Grid.Row="1" ItemsSource="{Binding RelatedPeople}" SelectedItem="{Binding SelectedRelation}" IsReadOnly="True"><DataGrid.Columns><DataGridTextColumn Header="人物" Binding="{Binding Name}" Width="*"/><DataGridTextColumn Header="与当前人物的关系" Binding="{Binding Role}" Width="*"/></DataGrid.Columns></DataGrid></Grid></TabItem>
-   <TabItem Header="  家族树  "><DockPanel Margin="8"><StackPanel DockPanel.Dock="Top" Margin="0,0,0,8"><WrapPanel><TextBox Width="150" Text="{Binding FamilyKeyword}"/><Button Content="查询人物" Command="{Binding LoadFamilyPeopleCommand}"/><ComboBox Width="220" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding Founder}" DisplayMemberPath="ChineseName"/><Button Content="显示家族树" Click="ShowTree_Click"/></WrapPanel><TextBlock Text="滚轮缩放 · 中键拖动 · 点击人物查看详情" Margin="0,8"/></StackPanel><graphs:FamilyTreeControl x:Name="FamilyTree"/></DockPanel></TabItem>
-   <TabItem Header="  关系网络  "><DockPanel Margin="8"><StackPanel DockPanel.Dock="Top" Margin="0,0,0,8"><WrapPanel><TextBox Width="150" Text="{Binding FamilyKeyword}"/><Button Content="查询人物" Command="{Binding LoadFamilyPeopleCommand}"/><ComboBox Width="220" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding Founder}" DisplayMemberPath="ChineseName"/><Button Content="显示关系网络" Click="ShowGraph_Click"/></WrapPanel><TextBlock Text="滚轮缩放 · 中键拖动 · 点击人物查看详情" Margin="0,8"/></StackPanel><graphs:RelationshipGraphControl x:Name="RelationGraph"/></DockPanel></TabItem>
-  <TabItem Header="  系统设置  "><ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="16">
+   <TabItem Header="家族树"><DockPanel Margin="8"><StackPanel DockPanel.Dock="Top" Margin="0,0,0,8"><WrapPanel><TextBox Width="150" Text="{Binding FamilyKeyword}"/><Button Content="查询人物" Command="{Binding LoadFamilyPeopleCommand}"/><ComboBox Width="220" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding Founder}" DisplayMemberPath="ChineseName"/><Button Content="显示家族树" Click="ShowTree_Click"/></WrapPanel><TextBlock Text="滚轮缩放 · 中键拖动 · 点击人物查看详情" Margin="0,8"/></StackPanel><graphs:FamilyTreeControl x:Name="FamilyTree"/></DockPanel></TabItem>
+   <TabItem Header="关系网络"><DockPanel Margin="8"><StackPanel DockPanel.Dock="Top" Margin="0,0,0,8"><WrapPanel><TextBox Width="150" Text="{Binding FamilyKeyword}"/><Button Content="查询人物" Command="{Binding LoadFamilyPeopleCommand}"/><ComboBox Width="220" ItemsSource="{Binding FamilyPeople}" SelectedItem="{Binding Founder}" DisplayMemberPath="ChineseName"/><Button Content="显示关系网络" Click="ShowGraph_Click"/></WrapPanel><TextBlock Text="滚轮缩放 · 中键拖动 · 点击人物查看详情" Margin="0,8"/></StackPanel><graphs:RelationshipGraphControl x:Name="RelationGraph"/></DockPanel></TabItem>
+  <TabItem Header="系统设置"><ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="16">
 <TextBlock Text="历史世界管理" FontSize="20" FontWeight="Bold"/><TextBlock Text="{Binding ActiveWorld.Name,StringFormat='当前世界：{0}'}" Margin="0,8"/>
 <WrapPanel Margin="0,8"><ComboBox Width="240" ItemsSource="{Binding Worlds}" SelectedItem="{Binding TargetWorld}" DisplayMemberPath="Name"/><Button Content="切换世界" Command="{Binding SwitchWorldCommand}"/></WrapPanel>
 <WrapPanel Margin="0,8"><TextBox Width="200" Text="{Binding NewWorldName}" ToolTip="新世界名称"/><TextBox Width="90" Text="{Binding NewWorldYear}" ToolTip="历史年份"/><Button Content="创建世界" Command="{Binding CreateWorldCommand}"/></WrapPanel>
