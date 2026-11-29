@@ -1,0 +1,345 @@
+{
+  "countryCode": "France",
+  "cultureCode": "French",
+  "chineseName": "法兰西",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified development sample; simplified naming rules",
+  "maleNames": [
+    {
+      "name": "Jean",
+      "chineseName": "让",
+      "weight": 1
+    },
+    {
+      "name": "Pierre",
+      "chineseName": "皮埃尔",
+      "weight": 1
+    },
+    {
+      "name": "Louis",
+      "chineseName": "路易",
+      "weight": 1
+    },
+    {
+      "name": "Jacques",
+      "chineseName": "雅克",
+      "weight": 1
+    },
+    {
+      "name": "Antoine",
+      "chineseName": "安托万",
+      "weight": 1
+    },
+    {
+      "name": "François",
+      "chineseName": "弗朗索瓦",
+      "weight": 1
+    },
+    {
+      "name": "Claude",
+      "chineseName": "克洛德",
+      "weight": 1
+    },
+    {
+      "name": "Henri",
+      "chineseName": "亨利",
+      "weight": 1
+    },
+    {
+      "name": "Nicolas",
+      "chineseName": "尼古拉",
+      "weight": 1
+    },
+    {
+      "name": "Guillaume",
+      "chineseName": "纪尧姆",
+      "weight": 1
+    },
+    {
+      "name": "Charles",
+      "chineseName": "夏尔",
+      "weight": 1
+    },
+    {
+      "name": "Étienne",
+      "chineseName": "艾蒂安",
+      "weight": 1
+    },
+    {
+      "name": "Michel",
+      "chineseName": "米歇尔",
+      "weight": 1
+    },
+    {
+      "name": "René",
+      "chineseName": "勒内",
+      "weight": 1
+    },
+    {
+      "name": "André",
+      "chineseName": "安德烈",
+      "weight": 1
+    },
+    {
+      "name": "Denis",
+      "chineseName": "德尼",
+      "weight": 1
+    },
+    {
+      "name": "Gabriel",
+      "chineseName": "加布里埃尔",
+      "weight": 1
+    },
+    {
+      "name": "Mathieu",
+      "chineseName": "马蒂厄",
+      "weight": 1
+    },
+    {
+      "name": "Paul",
+      "chineseName": "保罗",
+      "weight": 1
+    },
+    {
+      "name": "Philippe",
+      "chineseName": "菲利普",
+      "weight": 1
+    },
+    {
+      "name": "Simon",
+      "chineseName": "西蒙",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Marie",
+      "chineseName": "玛丽",
+      "weight": 1
+    },
+    {
+      "name": "Anne",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Jeanne",
+      "chineseName": "让娜",
+      "weight": 1
+    },
+    {
+      "name": "Marguerite",
+      "chineseName": "玛格丽特",
+      "weight": 1
+    },
+    {
+      "name": "Catherine",
+      "chineseName": "卡特琳",
+      "weight": 1
+    },
+    {
+      "name": "Élisabeth",
+      "chineseName": "伊丽莎白",
+      "weight": 1
+    },
+    {
+      "name": "Louise",
+      "chineseName": "路易丝",
+      "weight": 1
+    },
+    {
+      "name": "Françoise",
+      "chineseName": "弗朗索瓦丝",
+      "weight": 1
+    },
+    {
+      "name": "Madeleine",
+      "chineseName": "玛德莱娜",
+      "weight": 1
+    },
+    {
+      "name": "Charlotte",
+      "chineseName": "夏洛特",
+      "weight": 1
+    },
+    {
+      "name": "Suzanne",
+      "chineseName": "苏珊娜",
+      "weight": 1
+    },
+    {
+      "name": "Claire",
+      "chineseName": "克莱尔",
+      "weight": 1
+    },
+    {
+      "name": "Judith",
+      "chineseName": "朱迪特",
+      "weight": 1
+    },
+    {
+      "name": "Agathe",
+      "chineseName": "阿加特",
+      "weight": 1
+    },
+    {
+      "name": "Agnès",
+      "chineseName": "阿涅丝",
+      "weight": 1
+    },
+    {
+      "name": "Barbe",
+      "chineseName": "巴尔布",
+      "weight": 1
+    },
+    {
+      "name": "Brigitte",
+      "chineseName": "布丽吉特",
+      "weight": 1
+    },
+    {
+      "name": "Éléonore",
+      "chineseName": "埃莱奥诺尔",
+      "weight": 1
+    },
+    {
+      "name": "Geneviève",
+      "chineseName": "热纳维耶芙",
+      "weight": 1
+    },
+    {
+      "name": "Marthe",
+      "chineseName": "玛尔特",
+      "weight": 1
+    },
+    {
+      "name": "Thérèse",
+      "chineseName": "泰蕾兹",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Martin",
+      "chineseName": "马丁",
+      "weight": 1
+    },
+    {
+      "name": "Bernard",
+      "chineseName": "贝尔纳",
+      "weight": 1
+    },
+    {
+      "name": "Moreau",
+      "chineseName": "莫罗",
+      "weight": 1
+    },
+    {
+      "name": "Lefèvre",
+      "chineseName": "勒费弗尔",
+      "weight": 1
+    },
+    {
+      "name": "Dubois",
+      "chineseName": "迪布瓦",
+      "weight": 1
+    },
+    {
+      "name": "Durand",
+      "chineseName": "迪朗",
+      "weight": 1
+    },
+    {
+      "name": "Petit",
+      "chineseName": "珀蒂",
+      "weight": 1
+    },
+    {
+      "name": "Robert",
+      "chineseName": "罗贝尔",
+      "weight": 1
+    },
+    {
+      "name": "Richard",
+      "chineseName": "里夏尔",
+      "weight": 1
+    },
+    {
+      "name": "Simon",
+      "chineseName": "西蒙",
+      "weight": 1
+    },
+    {
+      "name": "Laurent",
+      "chineseName": "洛朗",
+      "weight": 1
+    },
+    {
+      "name": "Michel",
+      "chineseName": "米歇尔",
+      "weight": 1
+    },
+    {
+      "name": "Thomas",
+      "chineseName": "托马",
+      "weight": 1
+    },
+    {
+      "name": "Legrand",
+      "chineseName": "勒格朗",
+      "weight": 1
+    },
+    {
+      "name": "Lefebvre",
+      "chineseName": "勒费弗尔",
+      "weight": 1
+    },
+    {
+      "name": "Morel",
+      "chineseName": "莫雷尔",
+      "weight": 1
+    },
+    {
+      "name": "Roux",
+      "chineseName": "鲁",
+      "weight": 1
+    },
+    {
+      "name": "David",
+      "chineseName": "达维德",
+      "weight": 1
+    },
+    {
+      "name": "Bertrand",
+      "chineseName": "贝特朗",
+      "weight": 1
+    },
+    {
+      "name": "Vincent",
+      "chineseName": "樊尚",
+      "weight": 1
+    },
+    {
+      "name": "Fournier",
+      "chineseName": "富尼耶",
+      "weight": 1
+    },
+    {
+      "name": "Girard",
+      "chineseName": "吉拉尔",
+      "weight": 1
+    },
+    {
+      "name": "Bonnet",
+      "chineseName": "博内",
+      "weight": 1
+    },
+    {
+      "name": "Fontaine",
+      "chineseName": "丰泰纳",
+      "weight": 1
+    }
+  ]
+}

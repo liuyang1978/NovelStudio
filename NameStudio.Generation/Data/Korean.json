@@ -1,0 +1,105 @@
+{
+  "countryCode": "Korea",
+  "cultureCode": "Korean",
+  "chineseName": "朝鲜",
+  "familyNameFirst": true,
+  "separator": "",
+  "chineseSeparator": "",
+  "source": "Unverified historical-style development sample; Ottoman/Persian last elements are geographic bynames, not hereditary surnames; East Asian social status and spelling simplified",
+  "maleNames": [
+    {
+      "name": "성",
+      "chineseName": "成",
+      "weight": 1
+    },
+    {
+      "name": "준",
+      "chineseName": "俊",
+      "weight": 1
+    },
+    {
+      "name": "덕",
+      "chineseName": "德",
+      "weight": 1
+    },
+    {
+      "name": "현",
+      "chineseName": "贤",
+      "weight": 1
+    },
+    {
+      "name": "문",
+      "chineseName": "文",
+      "weight": 1
+    },
+    {
+      "name": "수",
+      "chineseName": "秀",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "옥",
+      "chineseName": "玉",
+      "weight": 1
+    },
+    {
+      "name": "정",
+      "chineseName": "贞",
+      "weight": 1
+    },
+    {
+      "name": "숙",
+      "chineseName": "淑",
+      "weight": 1
+    },
+    {
+      "name": "연",
+      "chineseName": "莲",
+      "weight": 1
+    },
+    {
+      "name": "매",
+      "chineseName": "梅",
+      "weight": 1
+    },
+    {
+      "name": "화",
+      "chineseName": "花",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "김",
+      "chineseName": "金",
+      "weight": 1
+    },
+    {
+      "name": "이",
+      "chineseName": "李",
+      "weight": 1
+    },
+    {
+      "name": "박",
+      "chineseName": "朴",
+      "weight": 1
+    },
+    {
+      "name": "최",
+      "chineseName": "崔",
+      "weight": 1
+    },
+    {
+      "name": "정",
+      "chineseName": "郑",
+      "weight": 1
+    },
+    {
+      "name": "강",
+      "chineseName": "姜",
+      "weight": 1
+    }
+  ]
+}

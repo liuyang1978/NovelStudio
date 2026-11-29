@@ -1,0 +1,105 @@
+{
+  "countryCode": "Japan",
+  "cultureCode": "Japanese",
+  "chineseName": "日本",
+  "familyNameFirst": true,
+  "separator": " ",
+  "chineseSeparator": " ",
+  "source": "Unverified historical-style development sample; Ottoman/Persian last elements are geographic bynames, not hereditary surnames; East Asian social status and spelling simplified",
+  "maleNames": [
+    {
+      "name": "太郎",
+      "chineseName": "太郎",
+      "weight": 1
+    },
+    {
+      "name": "次郎",
+      "chineseName": "次郎",
+      "weight": 1
+    },
+    {
+      "name": "三郎",
+      "chineseName": "三郎",
+      "weight": 1
+    },
+    {
+      "name": "源之助",
+      "chineseName": "源之助",
+      "weight": 1
+    },
+    {
+      "name": "甚兵衛",
+      "chineseName": "甚兵卫",
+      "weight": 1
+    },
+    {
+      "name": "新之助",
+      "chineseName": "新之助",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "菊",
+      "chineseName": "菊",
+      "weight": 1
+    },
+    {
+      "name": "松",
+      "chineseName": "松",
+      "weight": 1
+    },
+    {
+      "name": "梅",
+      "chineseName": "梅",
+      "weight": 1
+    },
+    {
+      "name": "竹",
+      "chineseName": "竹",
+      "weight": 1
+    },
+    {
+      "name": "花",
+      "chineseName": "花",
+      "weight": 1
+    },
+    {
+      "name": "千代",
+      "chineseName": "千代",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "佐藤",
+      "chineseName": "佐藤",
+      "weight": 1
+    },
+    {
+      "name": "伊藤",
+      "chineseName": "伊藤",
+      "weight": 1
+    },
+    {
+      "name": "田中",
+      "chineseName": "田中",
+      "weight": 1
+    },
+    {
+      "name": "山田",
+      "chineseName": "山田",
+      "weight": 1
+    },
+    {
+      "name": "小林",
+      "chineseName": "小林",
+      "weight": 1
+    },
+    {
+      "name": "中村",
+      "chineseName": "中村",
+      "weight": 1
+    }
+  ]
+}

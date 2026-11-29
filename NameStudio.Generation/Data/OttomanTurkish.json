@@ -1,0 +1,105 @@
+{
+  "countryCode": "OttomanEmpire",
+  "cultureCode": "OttomanTurkish",
+  "chineseName": "奥斯曼",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; Ottoman/Persian last elements are geographic bynames, not hereditary surnames; East Asian social status and spelling simplified",
+  "maleNames": [
+    {
+      "name": "Mehmed",
+      "chineseName": "穆罕默德",
+      "weight": 1
+    },
+    {
+      "name": "Ahmed",
+      "chineseName": "艾哈迈德",
+      "weight": 1
+    },
+    {
+      "name": "Mustafa",
+      "chineseName": "穆斯塔法",
+      "weight": 1
+    },
+    {
+      "name": "Ali",
+      "chineseName": "阿里",
+      "weight": 1
+    },
+    {
+      "name": "Hasan",
+      "chineseName": "哈桑",
+      "weight": 1
+    },
+    {
+      "name": "Hüseyin",
+      "chineseName": "侯赛因",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Fatma",
+      "chineseName": "法特玛",
+      "weight": 1
+    },
+    {
+      "name": "Ayşe",
+      "chineseName": "艾谢",
+      "weight": 1
+    },
+    {
+      "name": "Hatice",
+      "chineseName": "哈蒂杰",
+      "weight": 1
+    },
+    {
+      "name": "Emine",
+      "chineseName": "埃米内",
+      "weight": 1
+    },
+    {
+      "name": "Zeynep",
+      "chineseName": "泽伊内普",
+      "weight": 1
+    },
+    {
+      "name": "Ümmü",
+      "chineseName": "乌姆",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "İstanbullu",
+      "chineseName": "伊斯坦布尔人",
+      "weight": 1
+    },
+    {
+      "name": "Bursalı",
+      "chineseName": "布尔萨人",
+      "weight": 1
+    },
+    {
+      "name": "Üsküdarlı",
+      "chineseName": "于斯屈达尔人",
+      "weight": 1
+    },
+    {
+      "name": "Ankaralı",
+      "chineseName": "安卡拉人",
+      "weight": 1
+    },
+    {
+      "name": "Edirneli",
+      "chineseName": "埃迪尔内人",
+      "weight": 1
+    },
+    {
+      "name": "Konyalı",
+      "chineseName": "科尼亚人",
+      "weight": 1
+    }
+  ]
+}

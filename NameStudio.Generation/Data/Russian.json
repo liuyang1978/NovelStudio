@@ -1,0 +1,105 @@
+{
+  "countryCode": "Russia",
+  "cultureCode": "Russian",
+  "chineseName": "俄罗斯",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; not frequency data",
+  "maleNames": [
+    {
+      "name": "Иван",
+      "chineseName": "伊万",
+      "weight": 1
+    },
+    {
+      "name": "Пётр",
+      "chineseName": "彼得",
+      "weight": 1
+    },
+    {
+      "name": "Алексей",
+      "chineseName": "阿列克谢",
+      "weight": 1
+    },
+    {
+      "name": "Михаил",
+      "chineseName": "米哈伊尔",
+      "weight": 1
+    },
+    {
+      "name": "Фёдор",
+      "chineseName": "费奥多尔",
+      "weight": 1
+    },
+    {
+      "name": "Дмитрий",
+      "chineseName": "德米特里",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Анна",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Мария",
+      "chineseName": "玛丽亚",
+      "weight": 1
+    },
+    {
+      "name": "Евдокия",
+      "chineseName": "叶夫多基娅",
+      "weight": 1
+    },
+    {
+      "name": "Ирина",
+      "chineseName": "伊琳娜",
+      "weight": 1
+    },
+    {
+      "name": "Прасковья",
+      "chineseName": "普拉斯科维娅",
+      "weight": 1
+    },
+    {
+      "name": "Анастасия",
+      "chineseName": "阿纳斯塔西娅",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Иванов",
+      "chineseName": "伊万诺夫",
+      "weight": 1
+    },
+    {
+      "name": "Петров",
+      "chineseName": "彼得罗夫",
+      "weight": 1
+    },
+    {
+      "name": "Соколов",
+      "chineseName": "索科洛夫",
+      "weight": 1
+    },
+    {
+      "name": "Волков",
+      "chineseName": "沃尔科夫",
+      "weight": 1
+    },
+    {
+      "name": "Морозов",
+      "chineseName": "莫罗佐夫",
+      "weight": 1
+    },
+    {
+      "name": "Орлов",
+      "chineseName": "奥尔洛夫",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "countryCode": "Netherlands",
+  "cultureCode": "Dutch",
+  "chineseName": "尼德兰",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified development sample; simplified naming rules",
+  "maleNames": [
+    {
+      "name": "Jan",
+      "chineseName": "扬",
+      "weight": 1
+    },
+    {
+      "name": "Pieter",
+      "chineseName": "彼得",
+      "weight": 1
+    },
+    {
+      "name": "Willem",
+      "chineseName": "威廉",
+      "weight": 1
+    },
+    {
+      "name": "Hendrik",
+      "chineseName": "亨德里克",
+      "weight": 1
+    },
+    {
+      "name": "Cornelis",
+      "chineseName": "科内利斯",
+      "weight": 1
+    },
+    {
+      "name": "Jacob",
+      "chineseName": "雅各布",
+      "weight": 1
+    },
+    {
+      "name": "Dirk",
+      "chineseName": "迪尔克",
+      "weight": 1
+    },
+    {
+      "name": "Adriaen",
+      "chineseName": "阿德里安",
+      "weight": 1
+    },
+    {
+      "name": "Gerrit",
+      "chineseName": "赫里特",
+      "weight": 1
+    },
+    {
+      "name": "Maarten",
+      "chineseName": "马尔滕",
+      "weight": 1
+    },
+    {
+      "name": "Abraham",
+      "chineseName": "亚伯拉罕",
+      "weight": 1
+    },
+    {
+      "name": "Isaac",
+      "chineseName": "以撒",
+      "weight": 1
+    },
+    {
+      "name": "Claes",
+      "chineseName": "克拉斯",
+      "weight": 1
+    },
+    {
+      "name": "Thomas",
+      "chineseName": "托马斯",
+      "weight": 1
+    },
+    {
+      "name": "Simon",
+      "chineseName": "西蒙",
+      "weight": 1
+    },
+    {
+      "name": "David",
+      "chineseName": "大卫",
+      "weight": 1
+    },
+    {
+      "name": "Leendert",
+      "chineseName": "伦德特",
+      "weight": 1
+    },
+    {
+      "name": "Arent",
+      "chineseName": "阿伦特",
+      "weight": 1
+    },
+    {
+      "name": "Barent",
+      "chineseName": "巴伦特",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Maria",
+      "chineseName": "玛丽亚",
+      "weight": 1
+    },
+    {
+      "name": "Anna",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Catharina",
+      "chineseName": "卡塔琳娜",
+      "weight": 1
+    },
+    {
+      "name": "Elisabeth",
+      "chineseName": "伊丽莎白",
+      "weight": 1
+    },
+    {
+      "name": "Johanna",
+      "chineseName": "约翰娜",
+      "weight": 1
+    },
+    {
+      "name": "Geertruida",
+      "chineseName": "赫特鲁伊达",
+      "weight": 1
+    },
+    {
+      "name": "Neeltje",
+      "chineseName": "内尔切",
+      "weight": 1
+    },
+    {
+      "name": "Aaltje",
+      "chineseName": "阿尔切",
+      "weight": 1
+    },
+    {
+      "name": "Trijntje",
+      "chineseName": "特赖恩切",
+      "weight": 1
+    },
+    {
+      "name": "Lysbeth",
+      "chineseName": "莉斯贝特",
+      "weight": 1
+    },
+    {
+      "name": "Magdalena",
+      "chineseName": "玛格达莱娜",
+      "weight": 1
+    },
+    {
+      "name": "Sara",
+      "chineseName": "萨拉",
+      "weight": 1
+    },
+    {
+      "name": "Judith",
+      "chineseName": "朱迪特",
+      "weight": 1
+    },
+    {
+      "name": "Maritje",
+      "chineseName": "马里切",
+      "weight": 1
+    },
+    {
+      "name": "Adriana",
+      "chineseName": "阿德里亚娜",
+      "weight": 1
+    },
+    {
+      "name": "Barbara",
+      "chineseName": "芭芭拉",
+      "weight": 1
+    },
+    {
+      "name": "Debora",
+      "chineseName": "黛博拉",
+      "weight": 1
+    },
+    {
+      "name": "Geertje",
+      "chineseName": "赫尔切",
+      "weight": 1
+    },
+    {
+      "name": "Hendrickje",
+      "chineseName": "亨德里克切",
+      "weight": 1
+    },
+    {
+      "name": "Maartje",
+      "chineseName": "马尔切",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "de Vries",
+      "chineseName": "德弗里斯",
+      "weight": 1
+    },
+    {
+      "name": "Jansen",
+      "chineseName": "扬森",
+      "weight": 1
+    },
+    {
+      "name": "Bakker",
+      "chineseName": "巴克",
+      "weight": 1
+    },
+    {
+      "name": "van Dijk",
+      "chineseName": "范戴克",
+      "weight": 1
+    },
+    {
+      "name": "Visser",
+      "chineseName": "菲瑟",
+      "weight": 1
+    },
+    {
+      "name": "Smit",
+      "chineseName": "斯米特",
+      "weight": 1
+    },
+    {
+      "name": "De Jong",
+      "chineseName": "德容",
+      "weight": 1
+    },
+    {
+      "name": "Van der Meer",
+      "chineseName": "范德梅尔",
+      "weight": 1
+    },
+    {
+      "name": "Van Leeuwen",
+      "chineseName": "范莱文",
+      "weight": 1
+    },
+    {
+      "name": "Van den Berg",
+      "chineseName": "范登贝赫",
+      "weight": 1
+    },
+    {
+      "name": "De Boer",
+      "chineseName": "德布尔",
+      "weight": 1
+    },
+    {
+      "name": "Van der Velde",
+      "chineseName": "范德费尔德",
+      "weight": 1
+    },
+    {
+      "name": "Van der Linde",
+      "chineseName": "范德林德",
+      "weight": 1
+    },
+    {
+      "name": "Brouwer",
+      "chineseName": "布劳尔",
+      "weight": 1
+    },
+    {
+      "name": "Van Rijn",
+      "chineseName": "范莱因",
+      "weight": 1
+    },
+    {
+      "name": "Van Dam",
+      "chineseName": "范达姆",
+      "weight": 1
+    },
+    {
+      "name": "Van der Veen",
+      "chineseName": "范德芬",
+      "weight": 1
+    },
+    {
+      "name": "De Wit",
+      "chineseName": "德维特",
+      "weight": 1
+    },
+    {
+      "name": "De Groot",
+      "chineseName": "德赫罗特",
+      "weight": 1
+    },
+    {
+      "name": "Van der Wal",
+      "chineseName": "范德瓦尔",
+      "weight": 1
+    },
+    {
+      "name": "Van Houten",
+      "chineseName": "范豪滕",
+      "weight": 1
+    },
+    {
+      "name": "Van Beek",
+      "chineseName": "范贝克",
+      "weight": 1
+    },
+    {
+      "name": "Post",
+      "chineseName": "波斯特",
+      "weight": 1
+    },
+    {
+      "name": "Kuiper",
+      "chineseName": "凯珀",
+      "weight": 1
+    }
+  ]
+}

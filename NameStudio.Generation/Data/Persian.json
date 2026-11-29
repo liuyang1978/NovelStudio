@@ -1,0 +1,105 @@
+{
+  "countryCode": "SafavidPersia",
+  "cultureCode": "Persian",
+  "chineseName": "萨法维波斯",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; Ottoman/Persian last elements are geographic bynames, not hereditary surnames; East Asian social status and spelling simplified",
+  "maleNames": [
+    {
+      "name": "علی",
+      "chineseName": "阿里",
+      "weight": 1
+    },
+    {
+      "name": "حسن",
+      "chineseName": "哈桑",
+      "weight": 1
+    },
+    {
+      "name": "حسین",
+      "chineseName": "侯赛因",
+      "weight": 1
+    },
+    {
+      "name": "محمد",
+      "chineseName": "穆罕默德",
+      "weight": 1
+    },
+    {
+      "name": "عباس",
+      "chineseName": "阿巴斯",
+      "weight": 1
+    },
+    {
+      "name": "رضا",
+      "chineseName": "礼萨",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "فاطمه",
+      "chineseName": "法蒂玛",
+      "weight": 1
+    },
+    {
+      "name": "زینب",
+      "chineseName": "宰娜卜",
+      "weight": 1
+    },
+    {
+      "name": "مریم",
+      "chineseName": "玛丽亚姆",
+      "weight": 1
+    },
+    {
+      "name": "زهرا",
+      "chineseName": "扎赫拉",
+      "weight": 1
+    },
+    {
+      "name": "خدیجه",
+      "chineseName": "赫蒂彻",
+      "weight": 1
+    },
+    {
+      "name": "سکینه",
+      "chineseName": "萨基娜",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "شیرازی",
+      "chineseName": "设拉子人",
+      "weight": 1
+    },
+    {
+      "name": "اصفهانی",
+      "chineseName": "伊斯法罕人",
+      "weight": 1
+    },
+    {
+      "name": "تبریزی",
+      "chineseName": "大不里士人",
+      "weight": 1
+    },
+    {
+      "name": "قمی",
+      "chineseName": "库姆人",
+      "weight": 1
+    },
+    {
+      "name": "کاشانی",
+      "chineseName": "卡尚人",
+      "weight": 1
+    },
+    {
+      "name": "مشهدی",
+      "chineseName": "马什哈德人",
+      "weight": 1
+    }
+  ]
+}

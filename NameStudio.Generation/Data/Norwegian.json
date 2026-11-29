@@ -1,0 +1,105 @@
+{
+  "countryCode": "Norway",
+  "cultureCode": "Norwegian",
+  "chineseName": "挪威",
+  "familyNameFirst": false,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style development sample; Ottoman/Persian last elements are geographic bynames, not hereditary surnames; East Asian social status and spelling simplified",
+  "maleNames": [
+    {
+      "name": "Ole",
+      "chineseName": "奥勒",
+      "weight": 1
+    },
+    {
+      "name": "Hans",
+      "chineseName": "汉斯",
+      "weight": 1
+    },
+    {
+      "name": "Lars",
+      "chineseName": "拉尔斯",
+      "weight": 1
+    },
+    {
+      "name": "Anders",
+      "chineseName": "安德斯",
+      "weight": 1
+    },
+    {
+      "name": "Knud",
+      "chineseName": "克努德",
+      "weight": 1
+    },
+    {
+      "name": "Erik",
+      "chineseName": "埃里克",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Anne",
+      "chineseName": "安妮",
+      "weight": 1
+    },
+    {
+      "name": "Kari",
+      "chineseName": "卡丽",
+      "weight": 1
+    },
+    {
+      "name": "Ingeborg",
+      "chineseName": "英厄堡",
+      "weight": 1
+    },
+    {
+      "name": "Marit",
+      "chineseName": "玛丽特",
+      "weight": 1
+    },
+    {
+      "name": "Kirsten",
+      "chineseName": "基尔斯滕",
+      "weight": 1
+    },
+    {
+      "name": "Guri",
+      "chineseName": "古丽",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Olsen",
+      "chineseName": "奥尔森",
+      "weight": 1
+    },
+    {
+      "name": "Hansen",
+      "chineseName": "汉森",
+      "weight": 1
+    },
+    {
+      "name": "Larsen",
+      "chineseName": "拉尔森",
+      "weight": 1
+    },
+    {
+      "name": "Andersen",
+      "chineseName": "安德森",
+      "weight": 1
+    },
+    {
+      "name": "Knudsen",
+      "chineseName": "克努森",
+      "weight": 1
+    },
+    {
+      "name": "Eriksen",
+      "chineseName": "埃里克森",
+      "weight": 1
+    }
+  ]
+}

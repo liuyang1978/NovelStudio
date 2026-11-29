@@ -1,0 +1,375 @@
+{
+  "countryCode": "China",
+  "cultureCode": "Chinese",
+  "chineseName": "中国",
+  "familyNameFirst": true,
+  "separator": "",
+  "chineseSeparator": "",
+  "source": "Unverified development sample; simplified naming rules",
+  "maleNames": [
+    {
+      "name": "文",
+      "chineseName": "文",
+      "weight": 1
+    },
+    {
+      "name": "德",
+      "chineseName": "德",
+      "weight": 1
+    },
+    {
+      "name": "明",
+      "chineseName": "明",
+      "weight": 1
+    },
+    {
+      "name": "承",
+      "chineseName": "承",
+      "weight": 1
+    },
+    {
+      "name": "仁",
+      "chineseName": "仁",
+      "weight": 1
+    },
+    {
+      "name": "义",
+      "chineseName": "义",
+      "weight": 1
+    },
+    {
+      "name": "礼",
+      "chineseName": "礼",
+      "weight": 1
+    },
+    {
+      "name": "智",
+      "chineseName": "智",
+      "weight": 1
+    },
+    {
+      "name": "信",
+      "chineseName": "信",
+      "weight": 1
+    },
+    {
+      "name": "志远",
+      "chineseName": "志远",
+      "weight": 1
+    },
+    {
+      "name": "景文",
+      "chineseName": "景文",
+      "weight": 1
+    },
+    {
+      "name": "守正",
+      "chineseName": "守正",
+      "weight": 1
+    },
+    {
+      "name": "廷玉",
+      "chineseName": "廷玉",
+      "weight": 1
+    },
+    {
+      "name": "世昌",
+      "chineseName": "世昌",
+      "weight": 1
+    },
+    {
+      "name": "伯安",
+      "chineseName": "伯安",
+      "weight": 1
+    },
+    {
+      "name": "仲文",
+      "chineseName": "仲文",
+      "weight": 1
+    },
+    {
+      "name": "叔明",
+      "chineseName": "叔明",
+      "weight": 1
+    },
+    {
+      "name": "季良",
+      "chineseName": "季良",
+      "weight": 1
+    },
+    {
+      "name": "士诚",
+      "chineseName": "士诚",
+      "weight": 1
+    },
+    {
+      "name": "士元",
+      "chineseName": "士元",
+      "weight": 1
+    },
+    {
+      "name": "允中",
+      "chineseName": "允中",
+      "weight": 1
+    },
+    {
+      "name": "敬修",
+      "chineseName": "敬修",
+      "weight": 1
+    },
+    {
+      "name": "承恩",
+      "chineseName": "承恩",
+      "weight": 1
+    },
+    {
+      "name": "德昌",
+      "chineseName": "德昌",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "兰",
+      "chineseName": "兰",
+      "weight": 1
+    },
+    {
+      "name": "玉",
+      "chineseName": "玉",
+      "weight": 1
+    },
+    {
+      "name": "梅",
+      "chineseName": "梅",
+      "weight": 1
+    },
+    {
+      "name": "英",
+      "chineseName": "英",
+      "weight": 1
+    },
+    {
+      "name": "淑",
+      "chineseName": "淑",
+      "weight": 1
+    },
+    {
+      "name": "贞",
+      "chineseName": "贞",
+      "weight": 1
+    },
+    {
+      "name": "秀",
+      "chineseName": "秀",
+      "weight": 1
+    },
+    {
+      "name": "芳",
+      "chineseName": "芳",
+      "weight": 1
+    },
+    {
+      "name": "莲",
+      "chineseName": "莲",
+      "weight": 1
+    },
+    {
+      "name": "桂",
+      "chineseName": "桂",
+      "weight": 1
+    },
+    {
+      "name": "春",
+      "chineseName": "春",
+      "weight": 1
+    },
+    {
+      "name": "素",
+      "chineseName": "素",
+      "weight": 1
+    },
+    {
+      "name": "静",
+      "chineseName": "静",
+      "weight": 1
+    },
+    {
+      "name": "月",
+      "chineseName": "月",
+      "weight": 1
+    },
+    {
+      "name": "婉",
+      "chineseName": "婉",
+      "weight": 1
+    },
+    {
+      "name": "慧",
+      "chineseName": "慧",
+      "weight": 1
+    },
+    {
+      "name": "珍",
+      "chineseName": "珍",
+      "weight": 1
+    },
+    {
+      "name": "珠",
+      "chineseName": "珠",
+      "weight": 1
+    },
+    {
+      "name": "云",
+      "chineseName": "云",
+      "weight": 1
+    },
+    {
+      "name": "香",
+      "chineseName": "香",
+      "weight": 1
+    },
+    {
+      "name": "翠",
+      "chineseName": "翠",
+      "weight": 1
+    },
+    {
+      "name": "娥",
+      "chineseName": "娥",
+      "weight": 1
+    },
+    {
+      "name": "瑛",
+      "chineseName": "瑛",
+      "weight": 1
+    },
+    {
+      "name": "璧",
+      "chineseName": "璧",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "王",
+      "chineseName": "王",
+      "weight": 1
+    },
+    {
+      "name": "李",
+      "chineseName": "李",
+      "weight": 1
+    },
+    {
+      "name": "张",
+      "chineseName": "张",
+      "weight": 1
+    },
+    {
+      "name": "陈",
+      "chineseName": "陈",
+      "weight": 1
+    },
+    {
+      "name": "赵",
+      "chineseName": "赵",
+      "weight": 1
+    },
+    {
+      "name": "钱",
+      "chineseName": "钱",
+      "weight": 1
+    },
+    {
+      "name": "孙",
+      "chineseName": "孙",
+      "weight": 1
+    },
+    {
+      "name": "周",
+      "chineseName": "周",
+      "weight": 1
+    },
+    {
+      "name": "吴",
+      "chineseName": "吴",
+      "weight": 1
+    },
+    {
+      "name": "郑",
+      "chineseName": "郑",
+      "weight": 1
+    },
+    {
+      "name": "冯",
+      "chineseName": "冯",
+      "weight": 1
+    },
+    {
+      "name": "褚",
+      "chineseName": "褚",
+      "weight": 1
+    },
+    {
+      "name": "卫",
+      "chineseName": "卫",
+      "weight": 1
+    },
+    {
+      "name": "蒋",
+      "chineseName": "蒋",
+      "weight": 1
+    },
+    {
+      "name": "沈",
+      "chineseName": "沈",
+      "weight": 1
+    },
+    {
+      "name": "韩",
+      "chineseName": "韩",
+      "weight": 1
+    },
+    {
+      "name": "杨",
+      "chineseName": "杨",
+      "weight": 1
+    },
+    {
+      "name": "朱",
+      "chineseName": "朱",
+      "weight": 1
+    },
+    {
+      "name": "秦",
+      "chineseName": "秦",
+      "weight": 1
+    },
+    {
+      "name": "许",
+      "chineseName": "许",
+      "weight": 1
+    },
+    {
+      "name": "何",
+      "chineseName": "何",
+      "weight": 1
+    },
+    {
+      "name": "吕",
+      "chineseName": "吕",
+      "weight": 1
+    },
+    {
+      "name": "施",
+      "chineseName": "施",
+      "weight": 1
+    },
+    {
+      "name": "孔",
+      "chineseName": "孔",
+      "weight": 1
+    }
+  ]
+}

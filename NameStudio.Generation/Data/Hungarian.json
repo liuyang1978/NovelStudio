@@ -1,0 +1,105 @@
+{
+  "countryCode": "Hungary",
+  "cultureCode": "Hungarian",
+  "chineseName": "匈牙利",
+  "familyNameFirst": true,
+  "separator": " ",
+  "chineseSeparator": "·",
+  "source": "Unverified historical-style sample; modern spelling and simplified social conventions; geographic bynames are not hereditary surnames",
+  "maleNames": [
+    {
+      "name": "István",
+      "chineseName": "伊什特万",
+      "weight": 1
+    },
+    {
+      "name": "János",
+      "chineseName": "亚诺什",
+      "weight": 1
+    },
+    {
+      "name": "Miklós",
+      "chineseName": "米克洛什",
+      "weight": 1
+    },
+    {
+      "name": "György",
+      "chineseName": "久尔吉",
+      "weight": 1
+    },
+    {
+      "name": "Péter",
+      "chineseName": "彼得",
+      "weight": 1
+    },
+    {
+      "name": "Ferenc",
+      "chineseName": "费伦茨",
+      "weight": 1
+    }
+  ],
+  "femaleNames": [
+    {
+      "name": "Anna",
+      "chineseName": "安娜",
+      "weight": 1
+    },
+    {
+      "name": "Erzsébet",
+      "chineseName": "埃尔热贝特",
+      "weight": 1
+    },
+    {
+      "name": "Katalin",
+      "chineseName": "卡塔琳",
+      "weight": 1
+    },
+    {
+      "name": "Judit",
+      "chineseName": "尤迪特",
+      "weight": 1
+    },
+    {
+      "name": "Zsófia",
+      "chineseName": "若菲娅",
+      "weight": 1
+    },
+    {
+      "name": "Borbála",
+      "chineseName": "博尔巴拉",
+      "weight": 1
+    }
+  ],
+  "familyNames": [
+    {
+      "name": "Nagy",
+      "chineseName": "瑙吉",
+      "weight": 1
+    },
+    {
+      "name": "Kovács",
+      "chineseName": "科瓦奇",
+      "weight": 1
+    },
+    {
+      "name": "Tóth",
+      "chineseName": "托特",
+      "weight": 1
+    },
+    {
+      "name": "Szabó",
+      "chineseName": "萨博",
+      "weight": 1
+    },
+    {
+      "name": "Horváth",
+      "chineseName": "霍尔瓦特",
+      "weight": 1
+    },
+    {
+      "name": "Varga",
+      "chineseName": "沃尔高",
+      "weight": 1
+    }
+  ]
+}
